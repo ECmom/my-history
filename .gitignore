@@ -1,0 +1,17 @@
+# 환경변수 및 인증키
+.env
+
+# Python 가상환경
+.venv/
+.packages/
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# 로컬 데이터베이스
+*.db
+
+# 백업 및 테스트 파일
+backup-original/
+check.cjs

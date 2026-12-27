@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>모두의 한국사</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:auto;padding:30px 5% 80px;max-width:1200px;background:#f7f7f1;color:#203b35;font:16px/1.7 "Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,p{margin:0 0 14px}
+h1{font: bold 32px Georgia,serif;letter-spacing:-2px;display:flex;align-items:center;gap:12px}
+h1:before{content:"史";font-size:23px;background:#aa4934;color:white;padding:4px 9px;border-radius:6px}
+h2{font-size:23px}h3{font-size:19px}
+button,input,select{font:inherit;font-size:14px;color:inherit;background:white;border:1px solid #ccd8cf;border-radius:9px;padding:9px 13px;max-width:100%}
+button,summary,select{cursor:pointer;font-weight:600}
+button:hover,a:hover{color:#a43e27;border-color:#a43e27}
+button.active,#schSaveBtn,button[type=submit]{background:#185e50;color:white;border-color:#185e50}
+button:disabled{opacity:.5;cursor:default}
+a{color:#196658;text-decoration:none;font-size:14px;margin-right:9px}
+hr{border:0;border-top:1px solid #dce1d8;margin:20px 0}
+details,article,#libraryTab,#examInfoTab,#quizTab{background:white;border-radius:16px;padding:22px;border:1px solid #dce4dc}
+#tutor{background:linear-gradient(110deg,#103e38,#216858);color:white;padding:25px 28px;position:relative;overflow:hidden}
+#tutor:before{content:"";position:absolute;right:-28px;top:-75px;width:230px;height:230px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 9px,#ffffff15 10px 11px);pointer-events:none}
+#tutor summary{font-size:20px}
+#tutor form,nav,#filters,.row{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#tutor form{margin-top:15px;color:#193e36}
+#tutor input{flex:1;min-width:150px;padding:12px}
+#tutor button{background:#f3d599;color:#243b33;padding:12px 18px;border:0}
+#askResult{white-space:pre-wrap;margin-top:10px}
+nav button{background:transparent;border-color:transparent;font-size:16px}
+#itemsContainer{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px;align-items:start}
+article small,#countText{color:#59746a;font-weight:600}
+article h3{margin-top:7px}
+article details{padding:10px 0 0;border:0;border-top:1px solid #e1e7df;border-radius:0;font-size:14px}
+article input{width:60%;margin:12px 0}
+article p{min-height:82px;color:#42564e}
+ul{padding-left:20px}
+#quizChoices button{display:block;text-align:left;width:100%}
+#quizChoices button.active{background:#e4efe8;color:#154e3e}
+table{border-collapse:collapse;min-width:660px}
+td,th{border:1px solid #dce4dc}th{background:#eef3ef}
+#examInfoTab{overflow:auto}
+#historyMap{border-radius:12px;background:#edf2eb}
+#eraChartWrap{margin-top:20px}
+.bar{display:flex;height:38px;margin-bottom:10px}
+.bar span{text-align:center;line-height:38px;font-size:13px;color:white}
+@media(max-width:600px){body{padding:18px 12px}nav button{font-size:14px;padding:7px}#tutor,#quizTab,#examInfoTab{padding:15px}article p{min-height:0}.bar span{font-size:11px}}
+</style></head>
+<body>
+<h1>모두의 한국사</h1>
+<details id="tutor" open>
+<summary>AI 한국사 튜터</summary>
+<form onsubmit="event.preventDefault();askAI()">
+<input id="askInput" required maxlength="1000" aria-label="한국사 질문" placeholder="예) 대동법은 왜 시행했나요?">
+<button id="askButton" type="submit">질문하기 ↗</button></form>
+<div id="askResult" aria-live="polite"></div>
+</details>
+<hr>
+<nav>
+<button onclick="showTab('study')">학습</button>
+<button onclick="showTab('quiz')">기출 &amp; 출제경향</button>
+<button onclick="showTab('library')">도서관 검색</button>
+<button onclick="showTab('examInfo')">시험 정보(지도)</button>
+</nav><hr>
+  <!-- 탭 1: 학습 -->
+  <div id="studyTab">
+    <h2>시대별 학습</h2>
+    <div id="filters">
+      <button type="button" onclick="loadItems('')">전체</button>
+      <button type="button" onclick="loadItems('선사·고조선')">선사·고조선</button>
+      <button type="button" onclick="loadItems('삼국')">삼국</button>
+      <button type="button" onclick="loadItems('통일신라')">통일신라·발해</button>
+      <button type="button" onclick="loadItems('고려')">고려</button>
+      <button type="button" onclick="loadItems('조선')">조선</button>
+      <button type="button" onclick="loadItems('근대')">근대</button>
+      <button type="button" onclick="loadItems('현대')">현대</button>
+
+     </div>
+    <p id="countText">불러오는 중...</p>
+    <div id="itemsContainer"></div>
+  </div>
+
+  <!-- 탭 2: 기출 & 출제경향 -->
+  <div id="quizTab" hidden>
+<h2>한능검 연습문제</h2>
+<div class="row"><select aria-label="문제 선택" id="round" onchange="loadQuiz()">
+<option value="79 기본">79회 기본</option><option value="79 심화">79회 심화</option><option value="78 기본">78회 기본</option></select>
+<span id="quizProgress"></span></div><hr>
+<div id="quizQuestion"></div><div id="quizChoices"></div>
+<div class="row"><button id="prev" onclick="prevQuiz()">이전 5문제</button>
+<button id="next" onclick="nextQuiz()">다음 5문제</button></div>
+<details id="eraChartWrap" open><summary>연도별·시대별 출제 문항 수</summary>
+<p>프로젝트에 저장된 예시 수치입니다.</p><div id="chart"></div></details>
+</div>
+  <!-- 탭 3: 도서관 검색 -->
+ <div id="libraryTab" hidden>
+    <h2>도서관 및 한국사 자료 검색</h2>
+
+    <hr>
+
+    <h3>📚 주요 도서관·사료 검색 바로가기</h3>
+    <ul>
+      <li><a href="https://www.nl.go.kr/" target="_blank">국립중앙도서관 (도서·고문헌 통합검색) ↗</a></li>
+      <li><a href="https://www.riss.kr/" target="_blank">RISS 학술연구정보서비스 (논문·학술자료) ↗</a></li>
+      <li><a href="https://contents.history.go.kr/" target="_blank">우리역사넷 (국사편찬위원회 사료·해설) ↗</a></li>
+      <li><a href="https://www.historyexam.go.kr/" target="_blank">한국사능력검정시험 공식 홈페이지 ↗</a></li>
+    </ul>
+
+    <br>
+    <hr>
+
+    <h3>🔎 국립중앙도서관 바로 검색하기</h3>
+    <form action="https://www.nl.go.kr/NL/contents/search.do" method="get" target="_blank">
+      <p>
+<input type="text" name="kwd" size="50" placeholder="검색할 역사 키워드 입력 (예: 조선왕조실록)">        &nbsp;
+        <button type="submit">검색</button>
+      </p>
+    </form>
+
+    <br>
+
+    <h3>🏛️ 대전 지역 도서관 바로가기</h3>
+    <ul>
+      <li><a href="https://www.daejeon.go.kr/lib/" target="_blank">대전광역시 공공도서관 통합홈페이지 (한밭도서관·지역 도서관) ↗</a></li>
+    </ul>
+
+    <br>
+    <hr>
+
+    <details>
+      <summary><b>추천 한국사 자료·키워드 보기</b></summary>
+      <br>
+      <ul>
+        <li>삼국사기 / 삼국유사</li>
+        <li>고려사 / 조선왕조실록</li>
+        <li>한국사능력검정시험 기출 해설</li>
+      </ul>
+    </details>
+  </div>
+
+  <!-- 탭 4: 시험 정보 (지도) -->
+<div id="examInfoTab" hidden>
+    <h2>시험 정보 및 시험장 안내</h2>
+
+    <hr>
+
+    <h3>📅 한국사능력검정시험 일정</h3>
+    <input type="hidden" id="scheduleId">
+
+    <p>
+      <input type="text" id="schRound" size="18" placeholder="회차 (예: 제78회)">
+      &nbsp;
+      <input type="text" id="schApply" size="22" placeholder="원서접수">
+      &nbsp;
+      <input type="text" id="schDate" size="18" placeholder="시험일">
+    </p>
+    <p>
+      <input type="text" id="schResult" size="18" placeholder="합격발표">
+      &nbsp;
+      <input type="text" id="schGrade" size="18" placeholder="등급 (예: 심화·기본)">
+      &nbsp;
+      <button type="button" id="schSaveBtn" onclick="saveSchedule()">추가</button>
+      &nbsp;
+      <button type="button" onclick="resetScheduleForm()">취소</button>
+    </p>
+
+    <br>
+
+     <table border="1" cellpadding="8" cellspacing="0" width="100%">
+      <thead>
+        <tr>
+          <th>회차</th>
+          <th>원서 접수</th>
+          <th>시험일</th>
+          <th>합격자 발표</th>
+          <th>등급</th>
+          <th>관리</th>
+        </tr>
+      </thead>
+      <tbody id="scheduleTableBody">
+        <tr>
+          <td colspan="6">일정을 불러오는 중...</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <br>
+    <hr>
+
+    <h3>권역별 시험장 예시</h3>
+    <details>
+      <summary><b>대전·세종 권역 시험장 보기</b></summary>
+      <br>
+      <ul>
+        <li>충남대학교 (대전 유성구)</li>
+        <li>한밭대학교 (대전 유성구)</li>
+        <li>대전둔산중학교 (대전 서구)</li>
+        <li>대전고등학교 (대전 중구)</li>
+        <li>세종중학교 (세종)</li>
+        <li>아름중학교 (세종)</li>
+      </ul>
+      <p>
+        <a href="https://www.historyexam.go.kr/" target="_blank">이번 회차 실제 시험장 공식 확인하기 ↗</a>
+      </p>
+    </details>
+
+     <h2>시험 권역 지도</h2>
+     <p>표시는 권역 중심 위치입니다. 실제 시험장은 공식 홈페이지에서 확인하세요.</p><p id="mapStatus"></p><div id="historyMap" style="width: 100%; height: 400px;"></div>
+    </div>
+
+
+  <script>
+    const API_BASE = "";
+    const $ = id => document.getElementById(id);
+    const esc = value => String(value ?? "").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
+    let mapInstance, quizLoaded=false, schedules=[], items=[], answers={}, loadingMap=false;
+    async function request(url, options){
+      const response = await fetch(url,options);
+      if(!response.ok) throw Error(response.status);
+      return response;
+    }
+    function showTab(name){
+      const names = ["study","quiz","library","examInfo"];
+      if(!names.includes(name)) return;
+      names.forEach((key,i)=>{
+        $(key+"Tab").hidden=key!==name;
+        document.querySelectorAll("nav button")[i].classList.toggle("active",key===name);
+      });
+      if(name==="quiz" && !quizLoaded) loadQuiz();
+      if(name==="examInfo"){
+        loadSchedules();
+        if(mapInstance) mapInstance.invalidateSize();
+        else if(!loadingMap){
+          loadingMap=true;
+          $("mapStatus").textContent="지도를 불러오는 중…";
+          const css=document.createElement("link");
+          css.rel="stylesheet";css.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+          document.head.append(css);
+          const script=document.createElement("script");
+          script.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+          script.onload=()=>{ $("mapStatus").textContent=""; initMap() };
+          script.onerror=()=>{loadingMap=false;$("mapStatus").textContent="지도 연결 실패 · 인터넷 연결 후 시험 정보 탭을 다시 눌러 주세요."};
+          document.head.append(script);
+        }
+      }
+    }
+    function tutorFor(id){
+      $("tutor").open=true;
+      $("askInput").value=items.find(i=>i.id===id).title+" 핵심을 설명해줘";
+      $("askInput").focus();
+      window.scrollTo(0,0);
+    }
+    let studyVersion=0;
+    async function loadItems(era = "") {
+      const container = document.getElementById("itemsContainer");
+      const countText = document.getElementById("countText");
+      try {
+        const version=++studyVersion;
+        document.querySelectorAll("#filters button").forEach(b=>b.classList.toggle("active",b.textContent===(era||"전체") || (era==="통일신라" && b.textContent.startsWith(era))));
+        const data=await (await request("/items?era="+encodeURIComponent(era))).json();
+        if(version!==studyVersion)return;
+        items=data;
+        countText.innerText = `총 ${items.length}개의 항목`;
+
+        if (!items.length) {
+          container.innerHTML = "<p>해당 시대의 항목이 없습니다.</p>";
+          return;
+        }
+
+        container.innerHTML = items.map(item => `
+          <article>
+            <small>${esc(item.era)}　/　${esc(item.category)}</small>
+            <h3>${esc(item.title)}</h3><p>${esc(item.summary)}</p>
+            <button onclick="tutorFor(${item.id})">튜터에게 묻기 ↗</button>
+            <details style="margin-top:15px" ontoggle="if(this.open)loadNotes(${item.id})"><summary>메모 · 관련 자료</summary>
+            <input type="text" id="note-input-${item.id}" placeholder="메모 입력..." />
+            <button type="button" onclick="saveNote(${item.id})">메모 저장</button>
+            <ul id="note-list-${item.id}"></ul>
+             <div>
+              <a href="https://www.google.com/search?q=site:contents.history.go.kr+${encodeURIComponent(item.title || "")}" target="_blank">우리역사넷에서 검색 ↗</a>
+              <a href="https://www.historyexam.go.kr/" target="_blank">한국사능력검정시험 ↗</a>
+              <a href="https://www.riss.kr/search/Search.do?query=${encodeURIComponent(item.title || "")}" target="_blank">RISS 논문 검색 ↗</a>
+              <a href="https://www.nl.go.kr/NL/contents/search.do?kwd=${encodeURIComponent(item.title || "")}" target="_blank">국립중앙도서관 ↗</a>
+            </div>
+            </details></article>
+        `).join("");
+      } catch (err) {
+        countText.innerText = "항목을 불러오지 못했습니다. (서버 실행 확인)";
+        container.innerHTML = "";
+      }
+    }
+
+    async function loadNotes(itemId) {
+      try {
+        const res = await request(`${API_BASE}/notes?item_id=${itemId}`);
+        const notes = await res.json();
+        const ul = document.getElementById(`note-list-${itemId}`);
+        if (!ul) return;
+        ul.innerHTML = notes.map(n => `<li>${esc(n.note_content)}</li>`).join("");
+      } catch (err) { $("note-list-"+itemId).textContent="메모 조회 실패" }
+    }
+
+    async function saveNote(itemId) {
+      const input = document.getElementById(`note-input-${itemId}`);
+      const content = input.value.trim();
+      if (!content) return;
+      try {
+        await request(`${API_BASE}/notes`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ item_id: itemId, note_content: content })
+        });
+        input.value = "";
+        loadNotes(itemId);
+      } catch (err) {
+        alert("메모 저장 실패");
+      }
+    }
+
+    let quizList = [];
+    let quizVersion=0;
+    async function loadQuiz(){
+      const version=++quizVersion;
+      const [round,level]=$("round").value.split(" ");
+      quizLoaded=false;
+      $("quizChoices").textContent="문제를 불러오는 중…";
+      $("prev").disabled=$("next").disabled=true;
+      try{
+        const data=await (await request("/quiz?exam_round="+round+"&exam_level="+encodeURIComponent(level))).json();
+        if(version!==quizVersion)return;
+        quizList=data;quizPage=0;quizLoaded=true;showQuiz();
+      }catch{ $("quizChoices").textContent="문제 조회 실패 · 탭을 다시 눌러 주세요." }
+    }
+
+const QUIZ_PAGE_SIZE = 5;
+    let quizPage = 0;
+
+    function showQuiz() {
+      const qEl = document.getElementById("quizQuestion");
+      const cEl = document.getElementById("quizChoices");
+      const pEl = document.getElementById("quizProgress");
+      const rEl = document.getElementById("quizResult");
+      if (rEl) rEl.innerHTML = "";
+
+      if (!quizList || !quizList.length) {
+        if (qEl) qEl.innerText = "DB에 등록된 문제가 없습니다.";
+        if (cEl) cEl.innerHTML = "";
+        if (pEl) pEl.innerText = "";
+        return;
+      }
+
+      const totalPages = Math.ceil(quizList.length / QUIZ_PAGE_SIZE);
+      $("prev").disabled=quizPage===0; $("next").disabled=quizPage+1>=totalPages;
+      const start = quizPage * QUIZ_PAGE_SIZE;
+      const pageItems = quizList.slice(start, start + QUIZ_PAGE_SIZE);
+
+      if (qEl) qEl.innerText = "";
+      if (pEl) pEl.innerText = `${quizPage + 1} / ${totalPages} 페이지 (${start + 1}~${Math.min(start + QUIZ_PAGE_SIZE, quizList.length)}번)`;
+
+      cEl.innerHTML = pageItems.map((item, idx) => {
+        const realIdx = start + idx;
+        const choices = [item.choice_1, item.choice_2, item.choice_3, item.choice_4];
+        return `
+          <div style="padding: 12px; margin-bottom: 10px; border: 1px solid #e0e0e0; border-radius: 8px;">
+            <p style="margin: 0 0 8px;"><b>${item.question_no}. ${esc(item.question_text)}</b></p>
+            <div>
+              ${choices.map((text, cIdx) => `
+                <button type="button" style="margin: 2px;" onclick="checkQuiz(${cIdx + 1}, ${realIdx})">${cIdx + 1}. ${esc(text)}</button>
+              `).join("")}
+            </div>
+            <div id="quizResult-${realIdx}" style="margin-top: 6px; font-size: 0.9em;"></div>
+          </div>
+        `;
+      }).join("");
+      pageItems.forEach((q,i)=>{if(answers[q.id])checkQuiz(answers[q.id],start+i)});
+    }
+
+    function checkQuiz(selected, index) {
+      const item = quizList[index];
+      const rEl = document.getElementById(`quizResult-${index}`);
+      if (!item || !rEl) return;
+      const choices = [item.choice_1, item.choice_2, item.choice_3, item.choice_4];
+      answers[item.id]=selected;
+      rEl.parentElement.querySelectorAll("button").forEach((b,i)=>b.classList.toggle("active",i+1===selected));
+      rEl.style.color=selected===item.answer?"#176142":"#a23724";
+      rEl.textContent=(selected===item.answer?"정답입니다. ":"정답은 "+item.answer+"번입니다. ")+(item.explanation||"");
+    }
+
+    function prevQuiz() {
+      if (quizPage > 0) {
+        quizPage--;
+        showQuiz();
+      }
+    }
+
+    function nextQuiz() {
+      const totalPages = Math.ceil(quizList.length / QUIZ_PAGE_SIZE);
+      if (quizPage < totalPages - 1) {
+        quizPage++;
+        showQuiz();
+      }
+    }
+
+function updateChart(){
+      const series=[
+            { label: "선사·고조선", data: [3, 3, 2, 3], backgroundColor: "#94a3b8" },
+            { label: "삼국", data: [7, 6, 7, 7], backgroundColor: "#3b82f6" },
+            { label: "통일신라·발해", data: [4, 4, 4, 3], backgroundColor: "#06b6d4" },
+            { label: "고려", data: [8, 9, 8, 8], backgroundColor: "#10b981" },
+            { label: "조선", data: [13, 13, 14, 13], backgroundColor: "#f59e0b" },
+            { label: "근대", data: [10, 10, 9, 10], backgroundColor: "#ef4444" },
+            { label: "현대", data: [5, 5, 6, 6], backgroundColor: "#8b5cf6" }
+      ];
+      $("chart").innerHTML=series.map(d=>`<span style="color:${d.backgroundColor}">●</span> ${d.label}　`).join("")+
+        [2022,2023,2024,2025].map((y,i)=>`<div>${y}년</div><div class="bar">${series.map(d=>`<span title="${d.label} ${d.data[i]}문항" style="background:${d.backgroundColor};flex:${d.data[i]}">${d.data[i]}</span>`).join("")}</div>`).join("");
+    }
+    async function askAI() {
+      const input = document.getElementById("askInput");
+      const resultEl = document.getElementById("askResult");
+      const question = input.value.trim();
+      if (!question) return;
+      $("askButton").disabled=true;resultEl.innerText = "답변 생성 중...";
+      try {
+        const res = await request(`${API_BASE}/ask`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question })
+        });
+        const data = await res.json();
+        const sources = (data.sources || []).join(", ");
+        resultEl.textContent=data.answer+"\n참고 자료 · "+(sources||"없음");
+      } catch {resultEl.textContent="서버 연결을 확인해 주세요."}
+      finally{$("askButton").disabled=false}
+    }
+
+    function initMap() {
+      if (mapInstance) return;
+      mapInstance = L.map("historyMap").setView([36.35, 127.8], 6);
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: "&copy; OpenStreetMap"
+      }).addTo(mapInstance);
+      const examSites = [
+        { name: "서울 권역", lat: 37.5665, lng: 126.9780 },
+        { name: "대전·세종 권역", lat: 36.3504, lng: 127.3845 },
+        { name: "부산 권역", lat: 35.1796, lng: 129.0756 },
+        { name: "광주·전남 권역", lat: 35.1595, lng: 126.8526 },
+        { name: "대구·경북 권역", lat: 35.8714, lng: 128.6014 },
+        { name: "제주 권역", lat: 33.4996, lng: 126.5312 }
+      ];
+      examSites.forEach(s => {
+        L.marker([s.lat, s.lng]).addTo(mapInstance).bindPopup(s.name);
+      });
+    }
+
+    showTab("study");loadItems("");updateChart();
+    async function loadSchedules() {
+      const tbody = document.getElementById("scheduleTableBody");
+      if (!tbody) return;
+      try {
+        const res = await request(`${API_BASE}/exam-schedules`);
+        const list = schedules = await res.json();
+        if (!list.length) {
+          tbody.innerHTML = '<tr><td colspan="6">등록된 시험 일정이 없습니다. 위에서 추가해 보세요.</td></tr>';
+          return;
+        }
+        tbody.innerHTML = list.map(row => `
+          <tr>
+            <td>${esc(row.exam_round)}</td>
+            <td>${esc(row.apply_period)}</td>
+            <td>${esc(row.exam_date)}</td>
+            <td>${esc(row.result_date)}</td>
+            <td>${esc(row.grade)}</td>
+            <td>
+              <button type="button" onclick='editSchedule(schedules.find(r=>r.id===${row.id}))'>수정</button>
+              <button type="button" onclick="deleteSchedule(${row.id})">삭제</button>
+            </td>
+          </tr>
+        `).join("");
+      } catch (err) {
+        tbody.innerHTML = '<tr><td colspan="6">일정을 불러오지 못했습니다. (서버 실행 확인)</td></tr>';
+      }
+    }
+
+    async function saveSchedule() {
+      const id = document.getElementById("scheduleId").value;
+      const payload = {
+        exam_round: document.getElementById("schRound").value.trim(),
+        apply_period: document.getElementById("schApply").value.trim(),
+        exam_date: document.getElementById("schDate").value.trim(),
+        result_date: document.getElementById("schResult").value.trim(),
+        grade: document.getElementById("schGrade").value.trim()
+      };
+      if (!payload.exam_round || !payload.exam_date) {
+        alert("회차와 시험일은 필수입니다.");
+        return;
+      }
+      const url = id ? `${API_BASE}/exam-schedules/${id}` : `${API_BASE}/exam-schedules`;
+      const method = id ? "PUT" : "POST";
+      try { await request(url, {
+        method,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      } catch {alert("저장 실패");return}
+      resetScheduleForm();
+      loadSchedules();
+    }
+    
+
+    function editSchedule(row) {
+      document.getElementById("scheduleId").value = row.id;
+      document.getElementById("schRound").value = row.exam_round;
+      document.getElementById("schApply").value = row.apply_period;
+      document.getElementById("schDate").value = row.exam_date;
+      document.getElementById("schResult").value = row.result_date;
+      document.getElementById("schGrade").value = row.grade;
+      document.getElementById("schSaveBtn").innerText = "수정완료";
+    }
+
+    function resetScheduleForm() {
+      document.getElementById("scheduleId").value = "";
+      document.getElementById("schRound").value = "";
+      document.getElementById("schApply").value = "";
+      document.getElementById("schDate").value = "";
+      document.getElementById("schResult").value = "";
+      document.getElementById("schGrade").value = "";
+      document.getElementById("schSaveBtn").innerText = "추가";
+    }
+
+    async function deleteSchedule(id) {
+      if (!confirm("이 시험 일정을 삭제할까요?")) return;
+      try {await request(`/exam-schedules/${id}`, {method:"DELETE"})} catch {alert("삭제 실패");return}
+      if($("scheduleId").value==id)resetScheduleForm();
+      loadSchedules();
+    }
+
+  </script>
+</body>
+</html>
