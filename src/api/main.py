@@ -17,6 +17,7 @@ app = FastAPI(title="모두의 한국사 API")
 
 from src.db.database import DB_PATH, BASE_DIR, get_connection
 from src.model.schemas import StudyNoteCreate as NoteRequest, AskRequest, ExamScheduleRequest
+from src.api.llm_api import ask_llm as ask_history
 from contextlib import closing
 import re
 
@@ -88,36 +89,29 @@ def root():
 
 @app.post("/ask")
 def ask_llm(req: AskRequest):
-    # 학습 자료만 검색한다. 개인 메모와 일정은 프롬프트에 넣지 않는다.
-    words = re.findall(r"[가-힣0-9]+", req.question)
-    terms = {re.sub(r"(에서는|에서|에게|으로|은|는|을|를|이|가|의|와|과)$", "", w)
-             if len(w) >= 3 else w for w in words}
-    terms -= {"알려줘", "대해", "설명해줘", "정리해줘", "어떤", "무엇인가요"}
-    with closing(get_connection()) as conn:
-        rows = conn.execute("SELECT title,era,summary FROM history_items").fetchall()
-    def score(row):
-        return sum(5 * (w in row["title"]) + 2 * (w == row["era"]) +
-                   (w in row["summary"]) for w in terms if len(w) >= 2)
-    matches = sorted([r for r in rows if score(r)], key=score, reverse=True)[:3]
-    sources = [r["title"] + " (" + r["era"] + ")" for r in matches]
-    context = "\n".join(r["title"] + " — " + r["summary"] for r in matches)
-    instruction = ("다음 학습 자료만 근거로 사용하고 자료에 없는 내용은 없다고 말해." if matches
-                   else "이 질문은 학습 자료에 없어. 일반 지식으로 답하되 불확실한 내용은 명시해.")
-    prompt = f"너는 한국사 시험 튜터야. 한국어로 중복 없이 핵심 한 문장만 답해. {instruction}\n{context}\n질문 {req.question}"
-    payload = {"model": os.getenv("OLLAMA_MODEL", "gemma2:2b"), "prompt": prompt,
-               "stream": False, "options": {"temperature": 0.1, "num_predict": 300}}
-    request = urllib.request.Request("http://127.0.0.1:11434/api/generate",
-        data=json.dumps(payload).encode(), headers={"Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(request, timeout=90) as response:
-            answer = json.load(response)["response"].strip()
-            if not answer:
-                raise ValueError()
-        return {"answer": answer, "sources": sources or ["AI 일반 지식 · 학습 자료 미수록"]}
-    except (OSError, ValueError, KeyError):
-        return {"answer": "Ollama 응답을 받지 못했습니다. 아래는 학습 DB 검색 결과입니다.\n" +
-                (context or "일치하는 자료가 없습니다."), "sources": sources}
 
+    # RAG 기반 AI 튜터 실행
+    result = ask_history(
+        req.question,
+        req.keyword,
+        req.choice
+    )
+
+    # 참고자료가 없는 경우
+    if result is None:
+        return {
+            "answer": "관련 참고자료가 없습니다. 다른 키워드로 검색해주세요.",
+            "sources": []
+        }
+
+    # AI 답변과 참고자료 반환
+    return {
+        "answer": result["answer"],
+        "sources": [
+            item["title"]
+            for item in result["sources"]
+        ]
+    }
 # 발급받은 국립중앙도서관 API 키 (환경변수 또는 직접 입력)
 NL_API_KEY = os.getenv("NL_API_KEY", "")
 

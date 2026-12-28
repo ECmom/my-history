@@ -52,8 +52,24 @@ td,th{border:1px solid #dce4dc}th{background:#eef3ef}
 <details id="tutor" open>
 <summary>AI 한국사 튜터</summary>
 <form onsubmit="event.preventDefault();askAI()">
-<input id="askInput" required maxlength="1000" aria-label="한국사 질문" placeholder="예) 대동법은 왜 시행했나요?">
-<button id="askButton" type="submit">질문하기 ↗</button></form>
+
+  <select id="modelChoice" aria-label="AI 모델 선택">
+    <option value="1">Ollama (로컬 AI)</option>
+    <option value="2">OpenAI GPT</option>
+  </select>
+
+  <input id="keywordInput" required maxlength="100"
+    aria-label="핵심 키워드"
+    placeholder="핵심 키워드 예) 진흥왕">
+
+  <input id="askInput" required maxlength="1000"
+    aria-label="한국사 질문"
+    placeholder="예) 진흥왕의 주요 업적을 설명해줘">
+
+  <button id="askButton" type="submit">질문하기 ↗</button>
+
+</form>
+
 <div id="askResult" aria-live="polite"></div>
 </details>
 <hr>
@@ -418,14 +434,17 @@ function updateChart(){
     async function askAI() {
       const input = document.getElementById("askInput");
       const resultEl = document.getElementById("askResult");
-      const question = input.value.trim();
-      if (!question) return;
+    const question = input.value.trim();
+const keyword = document.getElementById("keywordInput").value.trim();
+const choice = document.getElementById("modelChoice").value;
+
+if (!question || !keyword) return;
       $("askButton").disabled=true;resultEl.innerText = "답변 생성 중...";
       try {
         const res = await request(`${API_BASE}/ask`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question })
+          body: JSON.stringify({ question, keyword, choice })
         });
         const data = await res.json();
         const sources = (data.sources || []).join(", ");
