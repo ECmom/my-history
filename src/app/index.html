@@ -58,10 +58,9 @@ td,th{border:1px solid #dce4dc}th{background:#eef3ef}
     <option value="2">OpenAI GPT</option>
   </select>
 
-  <input id="keywordInput" required maxlength="100"
+   <input id="keywordInput" maxlength="100"
     aria-label="핵심 키워드"
-    placeholder="핵심 키워드 예) 진흥왕">
-
+    placeholder="키워드 생략 시 AI 의미 검색">
   <input id="askInput" required maxlength="1000"
     aria-label="한국사 질문"
     placeholder="예) 진흥왕의 주요 업적을 설명해줘">
@@ -101,13 +100,27 @@ td,th{border:1px solid #dce4dc}th{background:#eef3ef}
   <div id="quizTab" hidden>
 <h2>한능검 연습문제</h2>
 <div class="row"><select aria-label="문제 선택" id="round" onchange="loadQuiz()">
-<option value="79 기본">79회 기본</option><option value="79 심화">79회 심화</option><option value="78 기본">78회 기본</option></select>
+<option value="81 심화">81회 심화</option>
+  <option value="79 기본">79회 기본</option><option value="79 심화">79회 심화</option><option value="78 기본">78회 기본</option></select>
 <span id="quizProgress"></span></div><hr>
 <div id="quizQuestion"></div><div id="quizChoices"></div>
 <div class="row"><button id="prev" onclick="prevQuiz()">이전 5문제</button>
 <button id="next" onclick="nextQuiz()">다음 5문제</button></div>
-<details id="eraChartWrap" open><summary>연도별·시대별 출제 문항 수</summary>
-<p>프로젝트에 저장된 예시 수치입니다.</p><div id="chart"></div></details>
+<!-- AI 모델별 성능 비교 그래프 -->
+<details id="modelChartWrap" open>
+    <summary>AI 모델별 시대 분류 정확도 비교</summary>
+
+    <p>한국사능력검정시험 제81회 심화 47문항 기준</p>
+
+    <div id="modelChart"></div>
+
+    <p>자체 시대 분류 기준표에 따른 실험 결과입니다.</p>
+</details>
+<details id="eraChartWrap" open>
+    <summary>시대별 출제 비율</summary>
+    <p>한국사능력검정시험 제81회 심화 50문항 기준</p>
+    <div id="chart"></div>
+</details>
 </div>
   <!-- 탭 3: 도서관 검색 -->
  <div id="libraryTab" hidden>
@@ -228,6 +241,14 @@ td,th{border:1px solid #dce4dc}th{background:#eef3ef}
 
   <script>
     const API_BASE = "";
+
+// Render 배포 환경에서는 GPT 사용
+if (location.hostname.endsWith(".onrender.com")) {
+    const model = document.getElementById("modelChoice");
+
+    model.value = "2";
+    model.querySelector('option[value="1"]').disabled = true;
+}
     const $ = id => document.getElementById(id);
     const esc = value => String(value ?? "").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
     let mapInstance, quizLoaded=false, schedules=[], items=[], answers={}, loadingMap=false;
@@ -375,28 +396,72 @@ const QUIZ_PAGE_SIZE = 5;
       if (pEl) pEl.innerText = `${quizPage + 1} / ${totalPages} 페이지 (${start + 1}~${Math.min(start + QUIZ_PAGE_SIZE, quizList.length)}번)`;
 
       cEl.innerHTML = pageItems.map((item, idx) => {
-        const realIdx = start + idx;
-        const choices = [item.choice_1, item.choice_2, item.choice_3, item.choice_4];
+             const realIdx = start + idx;
+
+        const choices = [
+            item.choice_1,
+            item.choice_2,
+            item.choice_3,
+            item.choice_4,
+            item.choice_5
+        ].filter(Boolean);
+
         return `
-          <div style="padding: 12px; margin-bottom: 10px; border: 1px solid #e0e0e0; border-radius: 8px;">
-            <p style="margin: 0 0 8px;"><b>${item.question_no}. ${esc(item.question_text)}</b></p>
-            <div>
+          <div style="padding:12px; margin-bottom:10px;
+                      border:1px solid #e0e0e0; border-radius:8px;">
+
+            <p style="margin:0 0 8px;">
+              <b>${item.question_no}. ${esc(item.question_text)}</b>
+            </p>
+
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
               ${choices.map((text, cIdx) => `
-                <button type="button" style="margin: 2px;" onclick="checkQuiz(${cIdx + 1}, ${realIdx})">${cIdx + 1}. ${esc(text)}</button>
+                <button type="button"
+                    style="margin:4px;"
+                    onclick="checkQuiz(${cIdx + 1}, ${realIdx})">
+
+                    ${cIdx + 1}.
+
+                    ${item.choice_type === "image"
+                        ? `<img src="/${esc(text)}"
+                                alt="${cIdx + 1}번 보기"
+                                style="max-width:150px;
+                                       max-height:130px;
+                                       vertical-align:middle;">`
+                        : esc(text)}
+
+                </button>
               `).join("")}
             </div>
-            <div id="quizResult-${realIdx}" style="margin-top: 6px; font-size: 0.9em;"></div>
+
+            <div id="quizResult-${realIdx}"
+                 style="margin-top:6px; font-size:0.9em;">
+            </div>
+
           </div>
         `;
       }).join("");
-      pageItems.forEach((q,i)=>{if(answers[q.id])checkQuiz(answers[q.id],start+i)});
+
+      pageItems.forEach((q, i) => {
+          if(answers[q.id]){
+              checkQuiz(answers[q.id], start + i);
+          }
+      });
     }
 
     function checkQuiz(selected, index) {
       const item = quizList[index];
       const rEl = document.getElementById(`quizResult-${index}`);
+
       if (!item || !rEl) return;
-      const choices = [item.choice_1, item.choice_2, item.choice_3, item.choice_4];
+
+      const choices = [
+          item.choice_1,
+          item.choice_2,
+          item.choice_3,
+          item.choice_4,
+          item.choice_5
+      ].filter(Boolean); 
       answers[item.id]=selected;
       rEl.parentElement.querySelectorAll("button").forEach((b,i)=>b.classList.toggle("active",i+1===selected));
       rEl.style.color=selected===item.answer?"#176142":"#a23724";
@@ -417,20 +482,112 @@ const QUIZ_PAGE_SIZE = 5;
         showQuiz();
       }
     }
+// AI 모델별 정확도 그래프
+async function loadModelChart(){
 
-function updateChart(){
-      const series=[
-            { label: "선사·고조선", data: [3, 3, 2, 3], backgroundColor: "#94a3b8" },
-            { label: "삼국", data: [7, 6, 7, 7], backgroundColor: "#3b82f6" },
-            { label: "통일신라·발해", data: [4, 4, 4, 3], backgroundColor: "#06b6d4" },
-            { label: "고려", data: [8, 9, 8, 8], backgroundColor: "#10b981" },
-            { label: "조선", data: [13, 13, 14, 13], backgroundColor: "#f59e0b" },
-            { label: "근대", data: [10, 10, 9, 10], backgroundColor: "#ef4444" },
-            { label: "현대", data: [5, 5, 6, 6], backgroundColor: "#8b5cf6" }
-      ];
-      $("chart").innerHTML=series.map(d=>`<span style="color:${d.backgroundColor}">●</span> ${d.label}　`).join("")+
-        [2022,2023,2024,2025].map((y,i)=>`<div>${y}년</div><div class="bar">${series.map(d=>`<span title="${d.label} ${d.data[i]}문항" style="background:${d.backgroundColor};flex:${d.data[i]}">${d.data[i]}</span>`).join("")}</div>`).join("");
+    const chart = document.getElementById("modelChart");
+
+    try {
+        const response = await request(
+            `${API_BASE}/model-comparison`
+        );
+
+        const data = await response.json();
+
+        chart.replaceChildren();
+
+        for (const model in data){
+
+            const accuracy = data[model]["정확도"];
+
+            const label = document.createElement("p");
+            label.textContent = model + "  " + accuracy + "%";
+            label.style.fontWeight = "bold";
+            label.style.marginBottom = "6px";
+
+            const background = document.createElement("div");
+            background.style.background = "#e8eeeb";
+            background.style.borderRadius = "8px";
+
+            const bar = document.createElement("div");
+            bar.style.width = accuracy + "%";
+            bar.style.height = "24px";
+            bar.style.borderRadius = "8px";
+
+            bar.style.background = model.includes("RAG")
+                ? "#176b58"
+                : "#91b8aa";
+
+            background.appendChild(bar);
+            chart.appendChild(label);
+            chart.appendChild(background);
+        }
+
+    } catch(error){
+        chart.textContent = "분석 결과를 불러오지 못했습니다.";
     }
+}
+
+loadModelChart();
+// 실제 기출문제 시대별 출제 비율
+async function updateChart(){
+
+    const chart = document.getElementById("chart");
+
+    try {
+        const response = await request(
+            `${API_BASE}/quiz-statistics`
+        );
+
+        const data = await response.json();
+
+        chart.replaceChildren();
+
+        // 전체 문항 수 계산
+        let total = 0;
+
+        for (const era in data){
+            total += data[era];
+        }
+
+        if (total === 0){
+            chart.textContent = "등록된 기출문제가 없습니다.";
+            return;
+        }
+
+        // 시대별 그래프 생성
+        for (const era in data){
+
+            const count = data[era];
+            const percent = count / total * 100;
+
+            const label = document.createElement("p");
+
+            label.textContent =
+                `${era}  ${count}문항 (${percent.toFixed(1)}%)`;
+
+            label.style.fontWeight = "bold";
+            label.style.marginBottom = "6px";
+
+            const background = document.createElement("div");
+            background.style.background = "#e8eeeb";
+            background.style.borderRadius = "8px";
+
+            const bar = document.createElement("div");
+            bar.style.width = percent + "%";
+            bar.style.height = "24px";
+            bar.style.background = "#176b58";
+            bar.style.borderRadius = "8px";
+
+            background.appendChild(bar);
+            chart.appendChild(label);
+            chart.appendChild(background);
+        }
+
+    } catch(error){
+        chart.textContent = "출제 통계를 불러오지 못했습니다.";
+    }
+}
     async function askAI() {
       const input = document.getElementById("askInput");
       const resultEl = document.getElementById("askResult");
@@ -438,7 +595,7 @@ function updateChart(){
 const keyword = document.getElementById("keywordInput").value.trim();
 const choice = document.getElementById("modelChoice").value;
 
-if (!question || !keyword) return;
+if (!question) return;
       $("askButton").disabled=true;resultEl.innerText = "답변 생성 중...";
       try {
         const res = await request(`${API_BASE}/ask`, {

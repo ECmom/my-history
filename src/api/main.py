@@ -1,4 +1,4 @@
-
+from src.db.supabase_db import get_client
 import sqlite3
 import json
 import urllib.request
@@ -6,6 +6,8 @@ import os
 import urllib.parse
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
+
 
 
 from fastapi import Query
@@ -175,9 +177,68 @@ def search_papers(query: str = Query(..., min_length=1)):
             }
         ],
     }
+# 시대별 출제 비율 조회
+@app.get("/quiz-statistics")
+def get_quiz_statistics():
+
+    client = get_client()
+
+    # Supabase 기출문제 조회
+    result = (
+        client.table("quiz_questions")
+        .select("era")
+        .eq("exam_round", 81)
+        .eq("exam_level", "심화")
+        .execute()
+    )
+
+    # 시대별 문항 수 초기화
+    statistics = {
+        "선사·고조선": 0,
+        "삼국": 0,
+        "통일신라·발해": 0,
+        "고려": 0,
+        "조선": 0,
+        "근대": 0,
+        "현대": 0
+    }
+
+    # 시대별 문항 수 계산
+    for item in result.data:
+        era = item["era"]
+
+        if era in statistics:
+            statistics[era] += 1
+
+    return statistics
+# AI 모델별 성능 비교 데이터 조회
+@app.get("/model-comparison")
+def get_model_comparison():
+
+    file_path = BASE_DIR / "quiz_data" / "81_모델비교.json"
+
+    with open(file_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    return data
 
 @app.get("/quiz")
 def get_quiz(exam_round: int = 79, exam_level: str = "기본"):
+        # 81회 심화는 Supabase에서 조회
+    if exam_round == 81 and exam_level == "심화":
+
+        client = get_client()
+
+        result = (
+            client.table("quiz_questions")
+            .select("*")
+            .eq("exam_round", exam_round)
+            .eq("exam_level", exam_level)
+            .order("question_no")
+            .execute()
+        )
+
+        return result.data
     conn = sqlite3.connect(str(DB_PATH))
     conn.row_factory = sqlite3.Row
     cur = conn.cursor()
@@ -272,4 +333,10 @@ def delete_exam_schedule(schedule_id: int):
         conn.commit()
         return {"status": "ok"}
     finally:
-        conn.close()        
+        conn.close()     
+ # 기출문제 보기 이미지 연결
+app.mount(
+    "/choices",
+    StaticFiles(directory=BASE_DIR / "quiz_data" / "choices"),
+    name="choices"
+)          

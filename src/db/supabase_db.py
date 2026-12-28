@@ -63,21 +63,35 @@ def create_history(era, country, category, title,
 
     return result.data
 
-# 한국사 지식 데이터 검색 함수
+# 한국사 지식 데이터 검색
 def search_history(keyword):
 
-    # Supabase 연결
     client = get_client()
 
-    # 제목에서 키워드 검색
-    result = (
-        client.table("history_items")
-        .select("*")
-        .ilike("title", f"%{keyword}%")
-        .execute()
-    )
+    results = []
 
-    return result.data
+    # 제목, 설명, 내용 순서로 검색
+    for column in ["title", "summary", "content"]:
+
+        result = (
+            client.table("history_items")
+            .select("*")
+            .ilike(column, f"%{keyword}%")
+            .order("id")
+            .limit(3)
+            .execute()
+        )
+
+        # 중복 자료 제외
+        for item in result.data:
+            if item not in results:
+                results.append(item)
+
+        # 참고자료 3건 확보 시 종료
+        if len(results) >= 3:
+            break
+
+    return results[:3]
 
 # 한국사 자료 중복 확인 함수
 def check_history_exists(source_name, source_id):

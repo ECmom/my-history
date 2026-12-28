@@ -8,8 +8,7 @@ from openai import OpenAI
 
 
 # OpenAI GPT 답변 생성 함수
-def ask_gpt(prompt):
-
+def ask_gpt(prompt, json_mode=False):
     # 환경변수에서 인증키 불러오기
     api_key = os.getenv("OPENAI_API_KEY")
 
@@ -26,18 +25,30 @@ def ask_gpt(prompt):
     response = client.responses.create(
         model=model,
         input=prompt,
+        text={
+            "format": {
+                "type": "json_object" if json_mode else "text"
+            }
+        },
         max_output_tokens=800,
         store=False
     )
-
     # 답변 반환
     return response.output_text
 
 # Supabase 기반 RAG 답변 생성 함수
 def ask_llm(question, keyword, choice=None):
 
-    # 1. Retrieval - 참고 자료 검색
-    results = search_history(keyword)
+     # 1. Retrieval - 참고 자료 검색
+    if keyword:
+        print("키워드 기반 RAG 검색")
+        results = search_history(keyword)
+
+    else:
+        from src.api.vector_search import search_vector
+
+        print("벡터 기반 RAG 검색")
+        results = search_vector(question)[:3]
 
     print("검색 결과:", len(results), "건")
 
@@ -72,6 +83,12 @@ def ask_llm(question, keyword, choice=None):
 4. 상류와 하류, 동서남북을 정확하게 구분해.
 5. 답변하기 전에 참고 자료와 일치하는지 확인해.
 6. 근거가 부족하면 '참고 자료가 부족합니다'라고 답해.
+7. 출발지와 도착지, 이전 장소와 이후 장소를 구분해.
+8. 사건의 원인, 전개 과정, 결과를 정확히 구분해.
+9. 참고 자료에 등장하는 사건의 핵심 인물과 역할을 빠뜨리지 마.
+10. 항쟁이나 전쟁은 주요 인물, 연도, 장소를 중심으로 설명해.
+11. 역사적 의의는 참고 자료에서 확인할 수 있는 범위로 설명해.
+12. 핵심 개념, 시험 대비 포인트, 키워드 사이에 모순이 없는지 점검해.
 
 [답변 작성 규칙]
 1. 초보자가 이해하기 쉬운 한국어를 사용해.

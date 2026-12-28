@@ -28,7 +28,7 @@ class StudyNote(StudyNoteCreate):
 from pydantic import Field
 class AskRequest(BaseModel):
     question: str = Field(min_length=1, max_length=1000)
-    keyword: str = Field(min_length=1, max_length=100)
+    keyword: str = Field(default="", max_length=100)
     choice: str = Field(pattern="^[12]$")
     
 class ExamScheduleRequest(BaseModel):
