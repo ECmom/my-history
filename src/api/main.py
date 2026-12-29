@@ -89,31 +89,117 @@ def root():
     return FileResponse(BASE_DIR / "src" / "app" / "index.html")
 
 
+from uuid import uuid4
+from fastapi import Request
+from starlette.middleware.sessions import SessionMiddleware
+from src.db.chat_store import save_chat
+
+# 브라우저에는 서명한 세션 ID만 저장합니다.
+app.add_middleware(
+    SessionMiddleware,
+    secret_key=os.environ["SESSION_SECRET"],
+    session_cookie="history_session",
+    max_age=None,
+    same_site="lax",
+    https_only=os.getenv("RENDER") == "true"
+)
+
+
 @app.post("/ask")
-def ask_llm(req: AskRequest):
+def ask_llm(req: AskRequest, request: Request):
+    if "session_id" not in request.session:
+        request.session["session_id"] = str(uuid4())
 
-    # RAG 기반 AI 튜터 실행
+     # 현재 질문
+    question = req.question
+
+    # 연속 질문 여부 확인
+    follow_words = ("그럼", "그러면", "그가", "그는",
+                    "그들의", "그것은", "그 이후", "이어서")
+
+    if question.strip().startswith(follow_words):
+
+        # 동일 세션의 직전 대화 조회
+        history = get_chat_history(
+            request.session["session_id"],
+            limit=1
+        )
+
+        if history:
+            previous = history[0]
+
+            question = f"""
+이전 질문: {previous["question"]}
+
+현재 질문: {req.question}
+
+이전 질문은 현재 질문의 대상을 파악하는 데만 활용해.
+현재 질문에 답변해.
+"""
+
+    # AI 튜터 실행
+    # DB 기반 Few-shot 예시 불러오기
+    from src.db.chat_store import get_few_shot_examples
+
+    examples = ""
+
+    try:
+        good_answers = get_few_shot_examples(
+            request.session["session_id"]
+        )
+
+        for item in good_answers:
+            examples += f"질문: {item['question']}\n"
+            examples += f"모범 답변: {item['answer']}\n\n"
+
+        print("Few-shot 적용 건수:", len(good_answers))
+
+    except Exception as error:
+        print("Few-shot 조회 실패:", type(error).__name__)
+
+    # AI 튜터 실행
     result = ask_history(
-        req.question,
+        question,
         req.keyword,
-        req.choice
-    )
-
-    # 참고자료가 없는 경우
+        req.choice,
+        examples
+    )   
+    
     if result is None:
         return {
             "answer": "관련 참고자료가 없습니다. 다른 키워드로 검색해주세요.",
-            "sources": []
+            "sources": [],
+            "saved": False
         }
 
-    # AI 답변과 참고자료 반환
-    return {
-        "answer": result["answer"],
-        "sources": [
-            item["title"]
-            for item in result["sources"]
-        ]
-    }
+    answer = result["answer"]
+    sources = [item["title"] for item in result["sources"]]
+    if req.choice == "2":
+        provider = "OpenAI"
+        model = os.getenv("OPENAI_MODEL") or "gpt-4.1-mini"
+    else:
+        provider = "Ollama"
+        model = "gemma2:2b"
+
+    saved = False
+    if answer and answer.strip() and answer != "OpenAI 인증키를 확인하세요.":
+        try:
+            rows = save_chat(
+                session_id=request.session["session_id"],
+                question=req.question,
+                answer=answer,
+                keyword=req.keyword,
+                provider=provider,
+                model=model,
+                evidence=", ".join(sources)
+            )
+            saved = bool(rows)
+        except Exception as error:
+            print("대화 저장 실패", type(error).__name__)
+
+    return {"answer": answer, "sources": sources, "saved": saved}
+
+
 # 발급받은 국립중앙도서관 API 키 (환경변수 또는 직접 입력)
 NL_API_KEY = os.getenv("NL_API_KEY", "")
 
@@ -221,6 +307,13 @@ def get_model_comparison():
         data = json.load(f)
 
     return data
+# AI 튜터 평가 결과 조회
+@app.get("/tutor-evaluation")
+def get_tutor_evaluation():
+    with (BASE_DIR / "tutor_summary.json").open(encoding="utf-8") as f:
+        return json.load(f)
+
+
 
 @app.get("/quiz")
 def get_quiz(exam_round: int = 79, exam_level: str = "기본"):
@@ -340,3 +433,59 @@ app.mount(
     StaticFiles(directory=BASE_DIR / "quiz_data" / "choices"),
     name="choices"
 )          
+from fastapi import Response, HTTPException
+from src.db.chat_store import get_chat_history
+
+
+# 현재 사용자의 대화 기록 조회
+@app.get("/chat-history")
+def chat_history(request: Request, response: Response):
+
+    response.headers["Cache-Control"] = "no-store"
+
+    session_id = request.session.get("session_id")
+
+    if not session_id:
+        return []
+
+    try:
+        return get_chat_history(session_id)
+
+    except Exception:
+        raise HTTPException(
+            status_code=503,
+            detail="대화 기록 조회 실패"
+        )
+from uuid import UUID
+from pydantic import BaseModel, StrictBool
+from src.db.chat_store import update_helpful
+
+
+class HelpfulRequest(BaseModel):
+    helpful: StrictBool
+
+
+@app.patch("/chat-history/{chat_id}/helpful")
+def set_helpful(chat_id: UUID,
+                body: HelpfulRequest,
+                request: Request):
+
+    session_id = request.session.get("session_id")
+
+    if not session_id:
+        raise HTTPException(401, "세션이 없습니다.")
+
+    try:
+        rows = update_helpful(
+            session_id,
+            str(chat_id),
+            body.helpful
+        )
+
+    except Exception:
+        raise HTTPException(503, "선택 저장에 실패했습니다.")
+
+    if not rows:
+        raise HTTPException(404, "대화를 찾을 수 없습니다.")
+
+    return {"helpful": rows[0]["helpful"]}    

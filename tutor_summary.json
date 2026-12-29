@@ -1,0 +1,45 @@
+{
+  "total": 5,
+  "averages": {
+    "keyword_pct": 97.78,
+    "event_pct": 95.0,
+    "recall_at_3_pct": 90.0
+  },
+  "details": [
+    {
+      "id": 1,
+      "question": "고려는 왜 몽골과 강화했으며 삼별초는 왜 항쟁했나요?",
+      "keyword_pct": 88.89,
+      "event_pct": 75.0,
+      "recall_at_3_pct": 100.0
+    },
+    {
+      "id": 2,
+      "question": "광개토대왕은 신라의 왕이었나요? 신라와의 관계를 설명해주세요.",
+      "keyword_pct": 100.0,
+      "event_pct": 100.0,
+      "recall_at_3_pct": 100.0
+    },
+    {
+      "id": 3,
+      "question": "신라와 백제는 언제 왜 나제동맹을 맺었나요?",
+      "keyword_pct": 100.0,
+      "event_pct": 100.0,
+      "recall_at_3_pct": 100.0
+    },
+    {
+      "id": 4,
+      "question": "김춘추는 누구이며 나당동맹에 어떤 역할을 했나요?",
+      "keyword_pct": 100.0,
+      "event_pct": 100.0,
+      "recall_at_3_pct": 100.0
+    },
+    {
+      "id": 5,
+      "question": "신라가 삼국을 통일하는 과정을 연도순으로 설명해주세요.",
+      "keyword_pct": 100.0,
+      "event_pct": 100.0,
+      "recall_at_3_pct": 50.0
+    }
+  ]
+}

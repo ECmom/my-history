@@ -29,7 +29,7 @@ def search_vector(question):
 
 if __name__ == "__main__":
 
-    question = "고려 시대 몽골에 끝까지 저항한 군사 조직은?"
+    question = "신라와 고구려 신라는 고구려를 배신하고 명나라를 섬긴건가?"
 
     print("질문:", question)
     print("===== 벡터 유사도 검색 시작 =====")
@@ -37,7 +37,6 @@ if __name__ == "__main__":
     results = search_vector(question)
 
     for item in results:
-
         print("시대:", item["era"])
         print("제목:", item["title"])
         print("설명:", item["summary"])
@@ -45,3 +44,4 @@ if __name__ == "__main__":
         print("----------------------")
 
     print("===== 검색 완료 =====")
+    
