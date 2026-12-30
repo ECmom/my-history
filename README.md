@@ -6,12 +6,26 @@
 
 [배포 앱 열기](https://my-history-zs56.onrender.com/) · [프로젝트 요약서](PROJECT_SUMMARY.md) · [저장소](https://github.com/ECmom/my-history)
 
+[발표·복습 가이드](STUDY_GUIDE.md)
+
+**실행 범위**  이 문서는 로컬 버전을 기준으로 합니다. 원본 이미지 192쪽은 저장소에 포함하지 않습니다. 공개 배포본에서는 제공되는 회차와 기능이 다를 수 있습니다.
+
+## 구현과 학습 범위
+
+| 구분 | 적용한 내용 |
+|---|---|
+| 수업에서 실습한 기초 | Python의 조건문·반복문·함수·모듈, FastAPI 요청 처리, Supabase 테이블과 CRUD |
+| 수업에서 소개된 개념의 확장 | 검색한 자료를 답변에 넣는 RAG, 키워드와 벡터 검색, 후보 재정렬, 답변 비교 |
+| AI 도움을 받은 작업 | HTML·CSS·JavaScript 연결, 검색 및 평가 코드 초안 작성, 오류 분석과 문서 정리 |
+| 직접 확인한 작업 | 시험지와 정답표 준비, 실행 결과 대조, Swagger와 웹 화면에서 저장·조회·복습 확인, 오답 사례 분석 |
+
 ## 사용 흐름
 
 1. AI 튜터에서 키워드에 ‘고려와 몽골’을 넣고 “고려는 왜 몽골과 강화했으며 삼별초는 왜 항쟁했나요?”라고 질문합니다. 답변 아래에서 참고 자료를 확인합니다.
 2. 내 대화 기록에서 같은 브라우저 세션의 최근 20건을 조회합니다. ‘그럼’ 등으로 시작하는 후속 질문에는 직전 질문을 모델에 함께 전달합니다. 이전 답변 전체를 자동으로 이어 붙이지는 않습니다.
 3. 기출 & 출제경향에서 급수와 회차를 선택합니다. 로컬 문제지가 있으면 원본 지문과 보기를 보고 풀며 배점에 따라 점수를 확인합니다. 모델 분류 실험과 GPT 튜터 평가는 앱 소개에서 확인합니다.
-4. 시험 정보 탭에서 2027년 회차별 일정과 지도를 확인합니다. 화면에 입력된 일정과 개인이 등록하는 일정을 구분합니다. 변경 사항은 [공식 공지](https://www.historyexam.go.kr/pst/view.do?bbs=noti&pst_sno=1000030163)에서 확인합니다.
+4. 같은 브라우저에서 **내 오답 노트 → 다시 풀기**를 선택합니다. 틀리면 횟수가 늘고, 맞히면 복습 목록에서 빠집니다. 지난 답과 정답은 펼쳐서 확인할 수 있습니다. 텍스트 근거가 있는 문항은 별도로 AI 해설을 요청할 수 있습니다.
+5. 시험 정보 탭에서 2027년 회차별 일정과 지도를 확인합니다. 화면에 입력된 일정과 사용자가 등록하는 공용 일정을 구분합니다. 변경 사항은 [공식 공지](https://www.historyexam.go.kr/pst/view.do?bbs=noti&pst_sno=1000030163)에서 확인합니다.
 
 ## 검색과 답변 생성
 
@@ -52,13 +66,32 @@ GPT에서 키워드 조건은 기본 조건보다 2문항 더 맞혔고, 벡터 
 
 1번은 1232년이 빠졌습니다. 5번은 필수 자료 2개 중 ‘신라의 삼국 통일’만 찾았고 ‘나당전쟁’은 놓쳤습니다. 대신 ‘후삼국 통일’과 ‘유금필’이 포함됐습니다. 이 결과는 소규모 점검용입니다. 답변 전체의 사실성은 별도로 검토해야 합니다.
 
+## 오답 노트와 기출 해설
+
+웹에서 보기를 선택하면 틀린 답을 서버로 보냅니다. 서버가 정답표를 다시 확인합니다. Supabase에는 세션·회차·급수·문제 모드·문항 번호 조합당 한 행을 두고 오답 횟수를 관리합니다. 복습 성공은 상태 변경이며 삭제는 별도 API입니다.
+
+| 동작 | 경로 |
+|---|---|
+| 오답 저장 및 조회 | `POST /wrong-answers`, `GET /wrong-answers` |
+| 복습 완료 및 삭제 | `PATCH /wrong-answers/{wrong_id}`, `DELETE /wrong-answers/{wrong_id}` |
+| 오답 목록과 다시 풀기 | `GET /wrong-note`, `GET /wrong-note/{wrong_id}` |
+| 다시 채점 및 해설 요청 | `POST /wrong-note/{wrong_id}/answer/{selected}`, `POST /wrong-note/{wrong_id}/explain/{model}` |
+
+**자료 범위**  로컬 16회분 800문항은 문제지 이미지와 위치 정보를 함께 사용합니다. 실습 당시 Supabase에는 81회 심화 50문항과 다른 회차의 학습용 요약본 16문항이 있었습니다. 이 두 집계를 합산하지 않습니다. 그림 보기를 해석해야 하거나 대조할 텍스트가 없는 경우 해설을 보류합니다.
+
+**앱과 실험의 차이**  앱의 해설은 기존 튜터 검색을 사용합니다. 아래 Python 실험은 별도로 실행했으며 아직 웹 해설에 적용하지 않았습니다.
+
+- 81회 심화 1번에서 일반 검색은 ‘문과’를 포함했습니다. 지문·정답·오답을 나눠 ‘신석기시대’, ‘빗살무늬토기’, ‘구석기시대’를 찾았습니다. Python이 번호를 표시해도 Ollama는 뗀석기의 쓰임을 잘못 설명했습니다. 같은 입력의 GPT 답변은 두 시대를 구분했습니다. 한 문항의 관찰입니다.
+- 47문항의 지문과 **정답 보기**를 이용해 근거 후보를 찾았습니다. 제목만 사용하면 16개, 요약까지 28개, 본문까지 38개 문항에서 후보가 나왔습니다. 표현 필터를 거치면 26개, 시대까지 맞으면 24개였습니다. 같은 시대 후보가 여러 개인 18문항 중 11문항에서 첫 자료가 바뀌었습니다. 순위가 바뀌었다고 품질이 개선됐다는 뜻은 아닙니다.
+- 후보가 없던 23문항 중 9개는 첫 검색에서, 12개는 표현 필터에서, 2개는 시대 대조에서 빠졌습니다. 별도 진단에서 저장 키워드로 8개 문항에 후보를 더 찾았습니다. 32/47은 **후보 발견율**이며 사실 검증이나 시험 채점 결과로 쓰지 않습니다.
+
 ## 설치와 설정
 
 Windows PowerShell과 Python 3.12 기준입니다. 배포 앱만 사용한다면 설치할 필요가 없습니다.
 
 ```powershell
 git clone https://github.com/ECmom/my-history.git
-cd my-history
+Set-Location my-history
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
@@ -91,10 +124,7 @@ NL_API_KEY=
 새 로컬 환경에서 저장소 최상위 폴더를 기준으로 실행합니다.
 
 ```powershell
-.\.venv\Scripts\python.exe -c "from src.db.database import init_db; init_db()"
-.\.venv\Scripts\python.exe -m src.db.seed_history
-.\.venv\Scripts\python.exe -m src.db.study_cards --save
-.\.venv\Scripts\python.exe -m src.db.seed_quiz
+.\.venv\Scripts\python.exe -m src.db.prepare_db
 ```
 
 이 명령은 로컬 SQLite 파일과 예제 자료를 준비합니다. 별도 Supabase 프로젝트를 쓰려면 아래 데이터와 함수가 추가로 필요합니다.
@@ -104,7 +134,7 @@ NL_API_KEY=
 | history_items | id, era, title, summary, content, embedding 등. 벡터 열은 vector(1536)입니다. |
 | match_history(query_embedding, match_count) | pgvector로 검색해 id, era, title, summary, content, similarity를 반환합니다. |
 | quiz_questions | 81회 심화 문항, 보기 1~5, 보기 형식, 정답, 시대 등을 저장합니다. |
-
+| quiz_wrong_answers | 세션별 오답과 복습 상태. 세션·회차·급수·모드·문항 번호의 복합 유일 제약을 사용합니다. |
 | history_chat_logs | id, session_id, question, answer, keyword, provider, model, evidence, helpful, created_at. 대화와 평가를 세션별로 조회합니다. |
 
 SQLite 초기화만으로 Supabase 데이터는 생성되지 않습니다. 별도 DB 스키마, 함수 및 자료를 준비해야 전체 기능을 재현할 수 있습니다.
@@ -127,7 +157,7 @@ SQLite 초기화만으로 Supabase 데이터는 생성되지 않습니다. 별�
 | src/db/supabase_db.py | Supabase 연결과 키워드 검색 |
 | src/db/database.py · src/db/schema.sql | SQLite 연결과 테이블 생성 |
 | quiz_data/81_모델비교.json · quiz_data/choices/ | 6개 조건의 집계와 이미지 보기 15개 |
-
+| src/db/wrong_answers.py | 오답 기록 조회, 저장, 횟수 갱신, 복습 완료와 삭제 |
 | src/api/title_search.py · src/api/hybrid_search.py | 질문 속 제목 탐색, 후보 통합 및 순위 결정 |
 | src/db/chat_store.py | 세션별 기록 저장, 조회, 평가 및 예시 선택 |
 | src/db/enrich_history.py · src/api/embedding_history.py | 학습 자료 추가 전 중복 확인 및 누락된 임베딩 생성 |
@@ -148,15 +178,15 @@ python -m src.api.evaluate_summary
 
 ## 배포와 데이터 관리
 
-- Render의 저장소 루트 기준 빌드 명령은 `pip install -r requirements.txt`, 시작 명령은 `uvicorn src.api.main:app --host 0.0.0.0 --port $PORT`입니다. 서버 시작 전 환경변수와 DB를 준비합니다.
+- Render의 저장소 루트 기준 빌드 명령은 `pip install -r requirements.txt`, 시작 명령은 `python -m src.db.prepare_db && uvicorn src.api.main:app --host 0.0.0.0 --port $PORT`입니다. 서버 시작 전 환경변수와 DB를 준비합니다.
 - 화면과 API는 로컬에서 확인했습니다. 배포 버전은 Render의 최신 커밋과 응답을 별도로 확인합니다. Render에서 로컬 Ollama 서버를 직접 사용할 수 없습니다.
-- SQLite에는 학습 카드, 노트, 개인 일정과 기존 회차를 저장합니다. 원격 배포에서는 파일의 영속성을 별도로 확인합니다.
+- SQLite에는 학습 카드, 노트, 등록 일정과 기존 회차를 저장합니다. 노트와 등록 일정은 세션별로 분리되지 않아 다른 사용자에게 보일 수 있습니다. 개인정보를 입력하지 마세요. 영구 디스크가 없으면 재배포 시 SQLite 변경분이 사라질 수 있습니다.
 - 질문과 답변, 근거는 Supabase에 기록됩니다. 세션 단위로 구분하며 로그인 계정으로 사용자를 식별하지 않습니다. 최근 20건은 화면 조회 한도입니다. 개인정보를 질문에 입력하지 마세요.
 - `.env`, 비밀키, 개인 대화와 운영 DB 덤프는 저장소에서 제외합니다.
 
 ## 자료 출처
 
-[한국민족문화대백과사전](https://encykorea.aks.ac.kr/) · [국사편찬위원회 한국사능력검정시험](https://www.historyexam.go.kr/) 제81회 심화 문제 및 정답. 시대 기준표와 모델별 비교 결과는 프로젝트에서 작성한 자체 분석입니다.
+[한국민족문화대백과사전](https://encykorea.aks.ac.kr/) · [국사편찬위원회 한국사능력검정시험](https://www.historyexam.go.kr/) 기본·심화 문제 및 정답. 시대 기준표와 모델별 비교 결과는 프로젝트에서 작성한 자체 분석입니다.
 
 ## 기출문제와 학습카드 개선 결과
 
@@ -170,4 +200,4 @@ python -m src.api.evaluate_summary
 
 - `quiz_data/papers.json`에 문항별 위치, 배점, 정답, 시대와 관련어를 저장한다. `GET /paper-data`는 12쪽이 모두 준비된 회차만 제공한다.
 - `quiz_data/paper_pages/` 아래에 세로 2100픽셀 JPEG를 둔다. 예를 들어 79회 기본은 `79b-01.jpg`부터 `79b-12.jpg`까지, 심화는 `79a-01.jpg`부터 `79a-12.jpg`까지다. 원본 문제 이미지는 Git에서 제외했다. 페이지가 없는 환경에서는 기존 연습문제와 81회 심화 조회를 유지한다.
-- 정답표 검사는 프로젝트 루트에서 `python -m src.db.audit_papers "D:\자동화시스템\git\한국사문제지"`로 실행한다. 원본과 DB는 변경하지 않는다.
+- 정답표 검사는 프로젝트 루트에서 `python -m src.db.audit_papers "시험지와 정답표가 있는 폴더"`로 실행한다. 원본과 DB는 변경하지 않는다.

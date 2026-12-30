@@ -72,6 +72,21 @@ td,th{border:1px solid #dce4dc}th{background:#eef3ef}
 .bar span{text-align:center;line-height:38px;font-size:13px;color:white}
 @media(min-width:1200px){body{font-size:clamp(16px,1vw,19px)}#tutor summary{font-size:1.3em}#tutor input,#tutor select,#tutor button,nav button,#studyTab button{font-size:1rem}#tutor{padding:clamp(26px,2vw,40px)}#itemsContainer{gap:20px}article h3{font-size:1.2em}h1{font-size:clamp(32px,2vw,40px)}}
 @media(max-width:600px){body{padding:18px 12px}nav button{font-size:14px;padding:7px}#tutor,#quizTab,#examInfoTab{padding:15px}article p{min-height:0}.bar span{font-size:11px}}
+</style><style>
+#paperViewer{padding:0;width:min(1160px,97vw);max-width:97vw;max-height:95dvh;border:0;border-radius:16px;color:#173f38;overflow:auto}
+#paperViewer::backdrop{background:rgb(9 35 32 / 70%)}
+body:has(#paperViewer[open]){overflow:hidden}
+#paperViewer header{position:sticky;top:0;z-index:2;display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#124d43;color:white;padding:14px clamp(12px,2vw,28px)}
+#paperViewer strong{font:800 clamp(22px,2.45vw,34px)/1.35 "Malgun Gothic",sans-serif;letter-spacing:-.045em}
+#paperViewer strong span{display:inline-block;background:#ac4735;border-radius:6px;padding:3px 7px;margin-right:8px;font-size:.85em}
+#paperTag{color:#153b34;background:#f5d69a;border-radius:20px;padding:3px 12px;font-size:14px;font-weight:700}
+#paperViewer button{font-size:14px;color:#fff;background:transparent;border-color:#ffffff66;padding:5px 10px}
+#paperViewer button:hover{background:#ffffff20}
+#paperOrigin{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;background:#f3f5ee;padding:9px 16px;color:#395951;font-size:14px}
+#paperScroll{overflow:auto}
+#paperFrame{overflow:hidden}
+#paperImage{display:block;width:100%;max-width:none}
+@media(max-width:600px){#paperViewer header{gap:8px;padding:13px 14px}#paperViewer strong{width:100%}#paperViewer button{font-size:13px;padding:4px 9px}#paperOrigin{font-size:12px}#paperTag{font-size:12px}}
 </style></head>
 <body>
 <h1>
@@ -236,6 +251,9 @@ box.append(title, info, answer, source, helpfulBtn);
 <nav>
 <button onclick="showTab('study')">학습</button>
 <button onclick="showTab('quiz')">기출 &amp; 출제경향</button>
+<form action="/wrong-note" method="get" style="margin:0;">
+    <button type="submit">내 오답 노트</button>
+</form>
 <button onclick="showTab('library')">도서관 검색</button>
 <button onclick="showTab('examInfo')">시험 정보(지도)</button>
 <button onclick="showTab('project')">모두의 한국사 소개</button>
@@ -262,12 +280,25 @@ box.append(title, info, answer, source, helpfulBtn);
     <p id="countText">불러오는 중...</p>
     <div id="itemsContainer"></div>
   </div>
+<!-- 내 오답 노트 -->
+<div id="wrongTab" hidden>
 
+    <h2>내 오답 노트</h2>
+
+    <p id="wrongCount"></p>
+
+    <div id="wrongList"></div>
+
+</div>
   <!-- 탭 2: 기출 & 출제경향 -->
   <div id="quizTab" hidden>
 <div id="quizLevels" class="row" style="margin-bottom:14px" role="group" aria-label="시험 종류">
   <button type="button" onclick="selectQuizLevel('기본')">기본</button>
   <button type="button" onclick="selectQuizLevel('심화')">심화</button>
+  <select id="quizMode" aria-label="문제 유형" onchange="selectQuizLevel($('round').value.split(' ')[1])">
+    <option value="standard">기출·연습문제</option>
+    <option value="summary">학습용 요약본</option>
+  </select>
   <select aria-label="시험 회차" id="round" onchange="loadQuiz()"></select>
 </div>
 <details id="eraChartWrap" open>
@@ -602,8 +633,7 @@ if (location.hostname.endsWith(".onrender.com")) {
       return response;
     }
     function showTab(name){
-      const names = ["study","quiz","library","examInfo","project"];
-      if(!names.includes(name)) return;
+const names = ["study","quiz","wrong","library","examInfo","project"];      if(!names.includes(name)) return;
       names.forEach((key,i)=>{
         $(key+"Tab").hidden=key!==name;
         document.querySelectorAll("nav button")[i].classList.toggle("active",key===name);
@@ -638,6 +668,7 @@ if (location.hostname.endsWith(".onrender.com")) {
       loadItems(studyEra);
     }
     async function openExam(round,no,level){
+      $("quizMode").value="standard";
       await selectQuizLevel(level);
       $("round").value=round+" "+level;
       if(!$("round").value)return;
@@ -779,11 +810,14 @@ if (location.hostname.endsWith(".onrender.com")) {
       }
       if(level!=="기본") level="심화";
       const available=levelRounds(level);
-      const rounds=available.length===8?available:(level==="기본"?[79,78]:[81,79]);
+      const isSummary=$("quizMode").value==="summary";
+      // 현재 요약본이 등록된 회차만 선택할 수 있게 합니다.
+      const summaryRounds=level==="기본"?[73,66,63,61,57]:[79,78,68];
+      const rounds=isSummary?summaryRounds:available.length===8?available:(level==="기본"?[79,78]:[81,79]);
       const select=$("round");
       const previous=select.value;
       select.replaceChildren(...rounds.map(n=>new Option(n+"회",n+" "+level)));
-      if(previous.endsWith(level))select.value=previous;
+      if(previous.endsWith(level) && rounds.includes(Number(previous.split(" ")[0])))select.value=previous;
       document.querySelectorAll("#quizLevels button").forEach(b=>{
         const active=b.textContent===level;
         b.classList.toggle("active",active);
@@ -796,27 +830,40 @@ if (location.hostname.endsWith(".onrender.com")) {
       const [round,level]=$("round").value.split(" ");
       quizLoaded=false;
       $("paperScore").textContent="";
-      drawSeries();
+      const summary=$("quizMode").value==="summary";
+      $("eraChartWrap").hidden=summary;
+      if(summary)$("series").hidden=true;
+      else drawSeries();
       for(const id of ["chart","topEras","chartBase","quizProgress","quizQuestion"]) $(id).replaceChildren();
       $("chartTitle").textContent=round==="81"?"시대별 출제 비율":"시대별 연습문제 비율";
       $("quizChoices").textContent="문제를 불러오는 중…";
       $("prev").disabled=$("next").disabled=true;
       try{
         const code=paperCode(round,level);
-        const data=papers?.[code]?.map(r=>({...r,code})) || await (await request("/quiz?exam_round="+round+"&exam_level="+encodeURIComponent(level))).json();
+        const params=new URLSearchParams({exam_round:round,exam_level:level});
+        let data;
+        if(summary){
+          const response=await request("/quiz-supabase?"+params);
+          const rows=await response.json();
+          data=rows.filter(q=>q.classification==="보기 대조 · 지문 요약" ||
+            q.question_text?.includes("[학습용 자료 요약]"));
+        }else{
+          data=papers?.[code]?.map(r=>({...r,code})) || await (await request("/quiz?"+params)).json();
+        }
         if(version!==quizVersion)return;
-        updateChart(data,round,level);
+        if(!summary)updateChart(data,round,level);
         quizList=data;quizPage=0;quizLoaded=true;showQuiz();scorePaper();
       }catch{ if(version!==quizVersion)return; $("quizChoices").textContent="문제 조회 실패 · 탭을 다시 눌러 주세요." }
     }
 
-function answerKey(item){return $("round").value+"-"+item.question_no;}
+function answerKey(item){return $("quizMode").value+"-"+$("round").value+"-"+item.question_no;}
 const QUIZ_PAGE_SIZE = 5;
     function scorePaper(){
-      if(!quizList[0]?.code)return;
+      if(!quizList.length || (!quizList[0].code && $("quizMode").value!=="summary"))return;
       const done=quizList.filter(q=>answers[answerKey(q)]);
       const score=done.reduce((v,q)=>v+(answers[answerKey(q)]===q.answer?q.score:0),0);
-      $("paperScore").textContent=done.length+" / 50문항 풀이 · 현재 "+score+" / 100점";
+      const total=quizList.reduce((sum,q)=>sum+Number(q.score),0);
+      $("paperScore").textContent=done.length+" / "+quizList.length+"문항 풀이 · 현재 "+score+" / "+total+"점";
     }
     function paperQuestion(item,index){
       const page="/paper-page/"+item.code+"-"+String(item.page).padStart(2,"0")+".jpg";
@@ -824,7 +871,7 @@ const QUIZ_PAGE_SIZE = 5;
       const width=item.width/2;
       return `<div style="padding:12px 0;border-bottom:1px solid #dce4dc">
         <div class="row"><strong>${item.question_no}번 · ${item.score}점</strong>
-        <a href="${page}" target="_blank" rel="noopener">원본 ${item.page}쪽 확대 ↗</a></div>
+        <a href="${page}" onclick="viewPaper(${index});return false">${item.page}쪽 확대 ⤢</a></div>
         <div style="position:relative;overflow:hidden;max-width:560px;aspect-ratio:${width}/${item.bottom-item.top};margin:10px auto">
           <img loading="lazy" alt="${item.question_no}번 문제와 보기" src="${page}" style="position:absolute;max-width:none;width:200%;height:auto;left:-${item.col*100}%;top:-${item.top*100/(item.bottom-item.top)}%">
         </div>
@@ -855,6 +902,9 @@ const QUIZ_PAGE_SIZE = 5;
       if (qEl) qEl.innerText = "";
       if (pEl) pEl.innerText = `${quizPage + 1} / ${totalPages} 페이지 (${start + 1}~${Math.min(start + QUIZ_PAGE_SIZE, quizList.length)}번)`;
 
+      if(pEl && $("quizMode").value==="summary"){
+        pEl.textContent="원본 문항 번호 · "+pageItems.map(q=>q.question_no+"번").join(", ");
+      }
       cEl.innerHTML = pageItems.map((item, idx) => {
              const realIdx = start + idx;
              if(item.code)return paperQuestion(item,realIdx);
@@ -872,7 +922,7 @@ const QUIZ_PAGE_SIZE = 5;
                       border:1px solid #e0e0e0; border-radius:8px;">
 
             <p style="margin:0 0 8px;">
-              <b>${item.question_no}. ${esc(item.question_text)}</b>
+              <b style="white-space:pre-line">${item.question_no}. ${esc(item.question_text)}</b>
             </p>
 
             <div style="display:flex; flex-wrap:wrap; gap:6px;">
@@ -905,12 +955,12 @@ const QUIZ_PAGE_SIZE = 5;
 
       pageItems.forEach((q, i) => {
           if(answers[answerKey(q)]){
-              checkQuiz(answers[answerKey(q)], start + i);
+      checkQuiz(answers[answerKey(q)], start + i, true);
           }
       });
     }
 
-    function checkQuiz(selected, index) {
+      async function checkQuiz(selected, index, restoring=false) {
       const item = quizList[index];
       const rEl = document.getElementById(`quizResult-${index}`);
 
@@ -923,8 +973,36 @@ const QUIZ_PAGE_SIZE = 5;
           item.choice_4,
           item.choice_5
       ].filter(Boolean); 
-      answers[answerKey(item)]=selected;
-      scorePaper();
+      answers[answerKey(item)] = selected;
+scorePaper();
+
+if (!restoring && selected !== item.answer) {
+
+    const [round, level] = $("round").value.split(" ");
+
+    const data = {
+        exam_round: Number(round),
+        exam_level: level,
+        quiz_mode: $("quizMode").value,
+        question_no: item.question_no,
+        selected_answer: selected
+    };
+
+    try {
+        const response = await request("/wrong-answers", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify(data)
+        });
+
+        const result = await response.json();
+
+        console.log("오답 저장 결과:", result);
+
+    } catch (error) {
+        console.error("오답 저장 실패:", error);
+    }
+}
       rEl.parentElement.querySelectorAll("button").forEach((b,i)=>b.classList.toggle("active",i+1===selected));
       rEl.style.color=selected===item.answer?"#176142":"#a23724";
       rEl.textContent=(selected===item.answer?"정답입니다. ":"정답은 "+item.answer+"번입니다. ")+(item.explanation||"");
@@ -1191,5 +1269,36 @@ if (!question) return;
     }
 
   </script>
+<dialog id="paperViewer" aria-label="모두의 한국사 기출문제 확대">
+  <header><strong><span>史</span>모두의 한국사</strong><span id="paperTag"></span>
+    <button id="paperZoom" type="button" style="margin-left:auto">확대</button>
+    <button type="button" onclick="$('paperViewer').close()">닫기 ✕</button>
+  </header>
+  <div id="paperOrigin"><span>출처 · 국사편찬위원회 한국사능력검정시험</span><a id="originalSheet" target="_blank" rel="noopener">원본 보기 ↗</a></div>
+  <div id="paperScroll"><div id="paperFrame"><img id="paperImage" alt="기출문제와 보기"></div></div>
+</dialog>
+<script>
+function viewPaper(index){
+  const item=quizList[index];
+  const url="/paper-page/"+item.code+"-"+String(item.page).padStart(2,"0")+".jpg";
+  const frame=$("paperFrame"),viewer=$("paperViewer"),zoom=$("paperZoom");
+  $("paperTag").textContent=item.code.slice(0,-1)+"회 "+(item.code.endsWith("b")?"기본":"심화")+" · "+item.page+"쪽";
+  $("originalSheet").href=url;
+  // 제목 띠만 화면에서 제외하고 원본 파일은 유지합니다.
+  const offset=item.page===1?(item.width===1440?339:303):(item.width===1440?175:130);
+  $("paperImage").style.marginTop=(-100*offset/item.width)+"%";
+  $("paperImage").src=url;
+  frame.style.width="100%";
+  zoom.textContent="확대";
+  zoom.onclick=()=>{
+    const fit=frame.style.width==="100%";
+    frame.style.width=fit?"200%":"100%";
+    zoom.textContent=fit?"맞춤":"확대";
+  };
+  viewer.showModal();
+  viewer.scrollTop=0;
+  $("paperScroll").scrollLeft=0;
+}
+</script>
 </body>
 </html>
