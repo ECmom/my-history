@@ -1,0 +1,12372 @@
+{
+ "57b": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 310,
+   "bottom": 1276,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "구석기",
+    "뗀석기",
+    "빗살무늬"
+   ],
+   "topics": [
+    "구석기 시대와 주먹도끼",
+    "신석기 시대와 빗살무늬 토기"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1274,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "화랑"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 310,
+   "bottom": 1221,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "단군",
+    "소도"
+   ],
+   "topics": [
+    "고조선과 8조법"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1219,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1222,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "백제",
+    "안시성",
+    "웅진",
+    "관산성"
+   ],
+   "topics": [
+    "백제 성왕"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1220,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "선덕여왕",
+    "김춘추"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1079,
+   "width": 1440,
+   "answer": 4,
+   "score": 3,
+   "era": "통일신라·발해",
+   "hints": [
+    "독서삼품",
+    "정효공주"
+   ]
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 1077,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 9,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1207,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "백제"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 1205,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1238,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "태조 왕건의 정책"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 1236,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 13,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 823,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "벽란도",
+    "개경"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 821,
+   "bottom": 1395,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1393,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "이자겸",
+    "몽골",
+    "팔만대장경",
+    "처인성"
+   ],
+   "topics": [
+    "팔만대장경 조판",
+    "팔만대장경"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1076,
+   "width": 1440,
+   "answer": 3,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "묘청",
+    "삼국사기",
+    "김부식",
+    "일연"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1074,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "정조와 수원 화성"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1339,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1337,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1314,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "불국사와 석굴암"
+   ]
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1312,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "사화",
+    "인조",
+    "조광조"
+   ]
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1257,
+   "width": 1440,
+   "answer": 3,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "정도전"
+   ],
+   "topics": [
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 1255,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "삼별초"
+   ],
+   "topics": [
+    "훈민정음 창제 (세종)",
+    "세종과 훈민정음",
+    "삼별초의 항쟁"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1168,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "비변사",
+    "세도정치"
+   ]
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 1166,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "이순신",
+    "한산도"
+   ],
+   "topics": [
+    "서희의 외교 담판",
+    "임진왜란과 수군의 활약"
+   ]
+  },
+  {
+   "question_no": 26,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1038,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "광해군",
+    "향약",
+    "동의보감"
+   ]
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 1036,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1325,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "태종이",
+    "숙종",
+    "척화비"
+   ],
+   "topics": [
+    "흥선 대원군과 척화비",
+    "장보고와 완도 청해진"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 1323,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 30,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1222,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "장용영",
+    "대동법",
+    "붕당"
+   ],
+   "topics": [
+    "대동법 시행",
+    "대동법",
+    "정조의 친위 부대 장용영"
+   ]
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 1220,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "갑오개혁",
+    "을사늑약"
+   ],
+   "topics": [
+    "갑오개혁 (1894)",
+    "갑오개혁"
+   ]
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1105,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 1103,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 848,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "규장각",
+    "훈련도감"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 846,
+   "bottom": 1460,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "신간회"
+   ],
+   "topics": [
+    "신간회와 민족 협동 전선"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1458,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1012,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "국채보상",
+    "독립운동",
+    "신흥무관",
+    "만민공동회",
+    "독립신문"
+   ],
+   "topics": [
+    "독립협회와 만민공동회",
+    "대구에서 시작된 국채 보상 운동"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1010,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "최충헌",
+    "만적"
+   ],
+   "topics": [
+    "최충헌의 봉사십조"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1015,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1013,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "민족운동",
+    "만세운동"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1203,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "독립군"
+   ],
+   "topics": [
+    "지청천과 한국광복군"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1201,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "헌병경찰"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1154,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1152,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "정부수립",
+    "625전쟁"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1223,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "독립협회",
+    "일제",
+    "조선어학회"
+   ],
+   "topics": [
+    "독립협회와 만민공동회"
+   ]
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1221,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "현대",
+   "hints": [
+    "민주화",
+    "6월민주",
+    "518민주"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1242,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1240,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "서희의 외교 담판"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1148,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "새마을운동"
+   ],
+   "topics": [
+    "1970년대 새마을 운동"
+   ]
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1146,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  }
+ ],
+ "61b": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 310,
+   "bottom": 1310,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "주먹도끼",
+    "청동기",
+    "민무늬",
+    "송국리"
+   ],
+   "topics": [
+    "구석기 시대와 주먹도끼",
+    "청동기 시대와 고인돌"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1308,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 310,
+   "bottom": 937,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "영고",
+    "동예",
+    "옥저",
+    "제천행사",
+    "사출도"
+   ],
+   "topics": [
+    "동예의 책화와 무천",
+    "부여의 제천 행사 영고"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 935,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1193,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "웅진",
+    "사비"
+   ],
+   "topics": [
+    "고조선과 8조법"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1191,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "백제",
+    "을지문덕",
+    "안시성"
+   ],
+   "topics": [
+    "살수대첩과 을지문덕"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 827,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "계백",
+    "황산벌",
+    "김유신",
+    "김춘추",
+    "매소성"
+   ],
+   "topics": [
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 825,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "불국사와 석굴암"
+   ]
+  },
+  {
+   "question_no": 9,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1166,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "화랑"
+   ],
+   "topics": [
+    "발해의 건국과 해동성국"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 1164,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "묘청",
+    "삼별초",
+    "만적"
+   ],
+   "topics": [
+    "삼별초의 항쟁"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1143,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "광종의 과거제와 노비안검법"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 1141,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "서원"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1241,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "벽란도",
+    "해동통보"
+   ],
+   "topics": [
+    "위만 조선의 중계 무역",
+    "숙종과 해동통보",
+    "장보고와 완도 청해진"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 1239,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "강감찬",
+    "동북9성",
+    "강동6주"
+   ],
+   "topics": [
+    "서희의 외교 담판",
+    "강감찬과 귀주 대첩"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1248,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "몽골",
+    "팔만대장경",
+    "직지",
+    "삼국사기"
+   ],
+   "topics": [
+    "팔만대장경 조판",
+    "팔만대장경"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 1246,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "최치원",
+    "장문휴"
+   ],
+   "topics": [
+    "최치원의 시무십여조",
+    "발해 무왕과 장문휴"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 796,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "중서문하성"
+   ],
+   "topics": [
+    "고려의 2성 6부제"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 794,
+   "bottom": 1412,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1410,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1133,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "집현전",
+    "사화",
+    "균역법"
+   ],
+   "topics": [
+    "영조의 균역법"
+   ]
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1131,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1154,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "수원화성",
+    "사간원"
+   ],
+   "topics": [
+    "정조와 수원 화성"
+   ]
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 1152,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "사화",
+    "인조"
+   ],
+   "topics": [
+    "무오사화와 조의제문"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1021,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 1019,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 26,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1286,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "정약용"
+   ],
+   "topics": [
+    "공민왕의 반원 개혁"
+   ]
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 1284,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "유관순",
+    "31운동"
+   ]
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 833,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "규장각"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 831,
+   "bottom": 1356,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1354,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1170,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1168,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "통일신라·발해",
+   "hints": [
+    "원성왕",
+    "독서삼품"
+   ],
+   "topics": [
+    "광종의 과거제와 노비안검법"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1182,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "독립협회",
+    "신민회",
+    "독립신문"
+   ],
+   "topics": [
+    "독립협회와 만민공동회"
+   ]
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1180,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "대한제국",
+    "청일전쟁"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1232,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "흥선 대원군과 척화비"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1230,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 961,
+   "width": 1440,
+   "answer": 3,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "독립군",
+    "김좌진",
+    "청산리"
+   ],
+   "topics": [
+    "청산리 전투와 어랑촌"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 959,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1014,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "산미증식"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1012,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "헌병경찰"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1134,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1132,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 983,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "임시정부"
+   ],
+   "topics": [
+    "대한민국 임시정부",
+    "지청천과 한국광복군",
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 981,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "광복이후",
+    "정부수립",
+    "510총선",
+    "좌우합작"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1300,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "현대",
+   "hints": [
+    "민주화",
+    "6월민주",
+    "518민주"
+   ],
+   "topics": [
+    "6월 민주 항쟁"
+   ]
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1298,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "7·4 남북 공동 성명"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1205,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "총독부"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1203,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1193,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "삼국시대"
+   ]
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1191,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "신문왕",
+    "후백제"
+   ],
+   "topics": [
+    "신문왕과 전제 왕권 강화",
+    "견훤과 후백제",
+    "대구에서 시작된 국채 보상 운동"
+   ]
+  }
+ ],
+ "62a": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 310,
+   "bottom": 1239,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "반달돌칼",
+    "민무늬"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1237,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "영고",
+    "제천행사",
+    "소도",
+    "사출도",
+    "책화"
+   ],
+   "topics": [
+    "부여의 제천 행사 영고"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 310,
+   "bottom": 1252,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1250,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려"
+   ]
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1229,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "백제"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1227,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 5,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "성왕이",
+    "계백",
+    "김춘추",
+    "기벌포",
+    "관산성"
+   ],
+   "topics": [
+    "백제 성왕",
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1207,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "삼국",
+   "hints": [
+    "고구려"
+   ]
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 1205,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 9,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1306,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "장보고와 완도 청해진"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 1304,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1189,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "윤관"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 1187,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "숙종과 해동통보"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1355,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 1353,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "이자겸",
+    "묘청",
+    "강조",
+    "처인성"
+   ],
+   "topics": [
+    "서희의 외교 담판"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 720,
+   "width": 1440,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 718,
+   "bottom": 1335,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "정중부",
+    "최충헌",
+    "신돈",
+    "개경",
+    "만적",
+    "전민변정"
+   ],
+   "topics": [
+    "최충헌의 봉사십조",
+    "공민왕의 반원 개혁"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1333,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "몽골",
+    "개경",
+    "최우"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 956,
+   "width": 1440,
+   "answer": 5,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "삼국사기"
+   ]
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 954,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "경국대전",
+    "비변사"
+   ],
+   "topics": [
+    "경국대전 완성"
+   ]
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1162,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "사간원",
+    "사헌부"
+   ]
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1160,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 5,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "집현전",
+    "훈민정음",
+    "세조",
+    "향약"
+   ],
+   "topics": [
+    "훈민정음 창제 (세종)",
+    "세종과 훈민정음"
+   ]
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1240,
+   "width": 1440,
+   "answer": 5,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 1238,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "대동법 시행",
+    "대동법"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 815,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "정도전"
+   ],
+   "topics": [
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 813,
+   "bottom": 1330,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "이순신",
+    "한산도"
+   ],
+   "topics": [
+    "임진왜란과 수군의 활약"
+   ]
+  },
+  {
+   "question_no": 26,
+   "page": 6,
+   "col": 1,
+   "top": 1328,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "사림",
+    "사화",
+    "김종직"
+   ],
+   "topics": [
+    "무오사화와 조의제문"
+   ]
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1251,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "정조",
+    "장용영",
+    "정약용"
+   ],
+   "topics": [
+    "정조의 친위 부대 장용영"
+   ]
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 0,
+   "top": 1249,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1057,
+   "width": 1440,
+   "answer": 5,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1055,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "홍경래",
+    "척화비"
+   ],
+   "topics": [
+    "흥선 대원군과 척화비"
+   ]
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1132,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "대한제국",
+    "한성순보",
+    "신식군대",
+    "별기군"
+   ]
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1130,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "동학농민",
+    "전봉준"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1265,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "개항",
+    "개화정책"
+   ]
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1263,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1254,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "대한제국",
+    "국채보상"
+   ],
+   "topics": [
+    "대구에서 시작된 국채 보상 운동"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1252,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 996,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "독립군",
+    "민족운동",
+    "신간회",
+    "봉오동"
+   ],
+   "topics": [
+    "신간회와 민족 협동 전선"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 994,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "독립군"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1228,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "독립운동",
+    "광복군"
+   ],
+   "topics": [
+    "지청천과 한국광복군"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1226,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "헌병경찰"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1182,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1180,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1216,
+   "width": 1440,
+   "answer": 5,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "6·25 전쟁과 인천 상륙 작전"
+   ]
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1214,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1186,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1184,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "현대",
+   "hints": [
+    "민주화"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1058,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "가야"
+   ],
+   "topics": [
+    "7·4 남북 공동 성명"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1056,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "영조",
+    "병인양요"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1950,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 175,
+   "bottom": 1950,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  }
+ ],
+ "63b": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 310,
+   "bottom": 1213,
+   "width": 1440,
+   "answer": 3,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "신석기",
+    "빗살무늬",
+    "비파형"
+   ],
+   "topics": [
+    "신석기 시대와 빗살무늬 토기"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1211,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "단군",
+    "책화"
+   ],
+   "topics": [
+    "고조선과 8조법",
+    "동예의 책화와 무천"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 310,
+   "bottom": 1284,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "김유신",
+    "김춘추",
+    "연개소문"
+   ],
+   "topics": [
+    "연개소문의 집권",
+    "장보고와 완도 청해진"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1282,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "영고"
+   ],
+   "topics": [
+    "부여의 제천 행사 영고"
+   ]
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1282,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "삼국",
+   "hints": [
+    "백제",
+    "무령왕"
+   ],
+   "topics": [
+    "백제 무령왕릉의 지석"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1280,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "대조영",
+    "해동성국",
+    "장문휴"
+   ],
+   "topics": [
+    "발해의 건국과 해동성국",
+    "발해 무왕과 장문휴"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1218,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 1216,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 9,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 753,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "최치원의 시무십여조"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 751,
+   "bottom": 1449,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "태조 왕건의 정책",
+    "광종의 과거제와 노비안검법"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 0,
+   "top": 1447,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "이자겸",
+    "정중부"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1288,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 13,
+   "page": 3,
+   "col": 1,
+   "top": 1286,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1292,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "별무반",
+    "중서문하성"
+   ],
+   "topics": [
+    "고려의 2성 6부제"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1290,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "공민왕의 반원 개혁"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1448,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1446,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "대동법",
+    "영정법"
+   ],
+   "topics": [
+    "대동법 시행",
+    "대동법"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1259,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1257,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "훈민정음",
+    "경국대전"
+   ],
+   "topics": [
+    "경국대전 완성",
+    "훈민정음 창제 (세종)",
+    "세종과 훈민정음"
+   ]
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1195,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "정도전",
+    "사림",
+    "조광조"
+   ],
+   "topics": [
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1193,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "삼국",
+   "hints": [
+    "삼국시대",
+    "을지문덕",
+    "살수대첩"
+   ],
+   "topics": [
+    "살수대첩과 을지문덕",
+    "강감찬과 귀주 대첩",
+    "임진왜란과 수군의 활약"
+   ]
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 871,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "벽란도",
+    "전시과"
+   ]
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 869,
+   "bottom": 1412,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "서희의 외교 담판"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 0,
+   "top": 1410,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1280,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "훈련도감",
+    "임진왜란"
+   ],
+   "topics": [
+    "삼별초의 항쟁",
+    "임진왜란과 수군의 활약"
+   ]
+  },
+  {
+   "question_no": 26,
+   "page": 6,
+   "col": 1,
+   "top": 1278,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "최승로",
+    "시무28조"
+   ],
+   "topics": [
+    "삼정의 문란과 삼정이정청"
+   ]
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1195,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "실학의 등장"
+   ]
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 0,
+   "top": 1193,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "정조",
+    "수원화성"
+   ],
+   "topics": [
+    "정조와 수원 화성"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1374,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "정조의 친위 부대 장용영"
+   ]
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1372,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "가야"
+   ]
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 959,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "개항",
+    "통감"
+   ]
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 957,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "개항",
+    "한성순보"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1069,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1067,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1364,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1362,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "신민회",
+    "조선어학회"
+   ]
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1268,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "김구",
+    "윤봉길"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1266,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "청산리"
+   ],
+   "topics": [
+    "청산리 전투와 어랑촌"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 964,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "총독부",
+    "민족운동",
+    "만세운동",
+    "물산장려"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 962,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1240,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "광복군",
+    "의열단"
+   ],
+   "topics": [
+    "지청천과 한국광복군",
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1238,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "만민공동회"
+   ],
+   "topics": [
+    "독립협회와 만민공동회"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1175,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1173,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "현대",
+   "hints": [
+    "510총선"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1109,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "유신헌법",
+    "반민족행위특별"
+   ]
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1107,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "민주화",
+    "경제개발",
+    "518민주"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1080,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "김대중",
+    "정상회담"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1078,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1184,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1182,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "임진왜란과 수군의 활약"
+   ]
+  }
+ ],
+ "66b": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 310,
+   "bottom": 1080,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "신석기",
+    "빗살무늬"
+   ],
+   "topics": [
+    "신석기 시대와 빗살무늬 토기"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1078,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "영고",
+    "제천행사",
+    "소도",
+    "사출도",
+    "책화"
+   ],
+   "topics": [
+    "동예의 책화와 무천",
+    "부여의 제천 행사 영고"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 310,
+   "bottom": 1257,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "백제",
+    "광개토",
+    "장수왕",
+    "소수림왕",
+    "고국천왕",
+    "사비"
+   ],
+   "topics": [
+    "광개토대왕의 정복 활동",
+    "고구려 광개토대왕",
+    "고구려 장수왕의 남진 정책"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1255,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1414,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "백제",
+    "진흥왕"
+   ],
+   "topics": [
+    "신라 진흥왕"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1412,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "기벌포"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 976,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 974,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 9,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1107,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "장보고"
+   ],
+   "topics": [
+    "장보고와 완도 청해진"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 1105,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1189,
+   "width": 1440,
+   "answer": 4,
+   "score": 3,
+   "era": "통일신라·발해",
+   "hints": [
+    "후삼국",
+    "견훤"
+   ],
+   "topics": [
+    "견훤과 후백제"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 1187,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "강감찬",
+    "귀주",
+    "개경"
+   ],
+   "topics": [
+    "강감찬과 귀주 대첩"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1243,
+   "width": 1440,
+   "answer": 3,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "광종",
+    "최승로",
+    "시무28조"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 1241,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "벽란도",
+    "개경"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1046,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "윤관",
+    "별무반",
+    "몽골",
+    "처인성",
+    "강동6주"
+   ],
+   "topics": [
+    "서희의 외교 담판",
+    "살수대첩과 을지문덕"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 1044,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "태조 왕건의 정책"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1030,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "동북9성"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 1028,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 847,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 845,
+   "bottom": 1375,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1373,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "규장각",
+    "훈련도감",
+    "병자호란",
+    "광해군"
+   ]
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1428,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 1426,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1262,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "사화",
+    "서원"
+   ]
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 1260,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "수원화성",
+    "임진왜란"
+   ],
+   "topics": [
+    "정조와 수원 화성",
+    "임진왜란과 수군의 활약"
+   ]
+  },
+  {
+   "question_no": 26,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 974,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "영조",
+    "대동법",
+    "균역법",
+    "영정법"
+   ],
+   "topics": [
+    "대동법 시행",
+    "대동법",
+    "영조의 균역법"
+   ]
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 972,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1303,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 1301,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "실학",
+    "동의보감"
+   ],
+   "topics": [
+    "실학의 등장"
+   ]
+  },
+  {
+   "question_no": 30,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1308,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "장용영",
+    "척화비"
+   ],
+   "topics": [
+    "정조의 친위 부대 장용영",
+    "흥선 대원군과 척화비"
+   ]
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 1306,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1272,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "을사늑약",
+    "안중근",
+    "홍범도"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 1270,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 804,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "강화도조약",
+    "임오군란",
+    "갑오개혁"
+   ],
+   "topics": [
+    "갑오개혁 (1894)",
+    "갑오개혁"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 802,
+   "bottom": 1443,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "신민회"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1441,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1136,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "동학농민",
+    "전봉준"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1134,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "국채보상",
+    "물산장려"
+   ],
+   "topics": [
+    "대구에서 시작된 국채 보상 운동"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1392,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "대한제국",
+    "한성순보"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1390,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "만세운동"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1272,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "헌병경찰"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1270,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "31운동",
+    "독립운동",
+    "김구",
+    "만민공동회"
+   ],
+   "topics": [
+    "독립협회와 만민공동회"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1276,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "독립군",
+    "의열단",
+    "김원봉"
+   ],
+   "topics": [
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1274,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "삼별초의 항쟁"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1262,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1260,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1240,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "현대",
+   "hints": [
+    "민주화",
+    "6월민주",
+    "518민주"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1238,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "현대",
+   "hints": [
+    "정상회담",
+    "북한"
+   ],
+   "topics": [
+    "7·4 남북 공동 성명"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1229,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1227,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "세종",
+    "훈민정음"
+   ],
+   "topics": [
+    "훈민정음 창제 (세종)",
+    "세종과 훈민정음"
+   ]
+  }
+ ],
+ "68a": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 310,
+   "bottom": 1270,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "고인돌"
+   ],
+   "topics": [
+    "청동기 시대와 고인돌"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1268,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 310,
+   "bottom": 962,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "영고",
+    "제천행사",
+    "소도",
+    "사출도"
+   ],
+   "topics": [
+    "부여의 제천 행사 영고"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 960,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "백제",
+    "무령왕",
+    "성왕이",
+    "웅진"
+   ],
+   "topics": [
+    "백제 무령왕릉의 지석"
+   ]
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1206,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "백제",
+    "가야",
+    "계백",
+    "황산벌",
+    "진흥왕",
+    "김춘추",
+    "안시성",
+    "대가야"
+   ],
+   "topics": [
+    "신라 진흥왕",
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1204,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "최치원"
+   ],
+   "topics": [
+    "거칠부와 국사 편찬",
+    "최치원의 시무십여조"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 864,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 862,
+   "bottom": 1404,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "삼국사기"
+   ]
+  },
+  {
+   "question_no": 9,
+   "page": 2,
+   "col": 1,
+   "top": 1402,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1165,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 0,
+   "top": 1163,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 5,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "노비안검법",
+    "최승로",
+    "시무28조",
+    "신돈",
+    "전민변정"
+   ],
+   "topics": [
+    "광종의 과거제와 노비안검법",
+    "공민왕의 반원 개혁"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1204,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "개경"
+   ],
+   "topics": [
+    "9주 5소경"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 3,
+   "col": 1,
+   "top": 1202,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "윤관"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1162,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1160,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "몽골",
+    "무신정권"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1290,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "몽골",
+    "의천"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1288,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "장영실",
+    "신미양요"
+   ],
+   "topics": [
+    "불국사와 석굴암"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1044,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "서원"
+   ],
+   "topics": [
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1042,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "경국대전",
+    "사화"
+   ],
+   "topics": [
+    "경국대전 완성"
+   ]
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1241,
+   "width": 1440,
+   "answer": 3,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "고조선"
+   ],
+   "topics": [
+    "고조선과 8조법",
+    "삼정의 문란과 삼정이정청"
+   ]
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1239,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1168,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 1166,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "벽란도"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1207,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "탕평",
+    "장용영",
+    "균역법"
+   ],
+   "topics": [
+    "정조의 친위 부대 장용영",
+    "영조의 균역법"
+   ]
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 1205,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 26,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 689,
+   "width": 1440,
+   "answer": 4,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "사화",
+    "인조"
+   ]
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 687,
+   "bottom": 1326,
+   "width": 1440,
+   "answer": 2,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "총독부"
+   ]
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 0,
+   "top": 1324,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "수령",
+    "사간원"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1192,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "태조 왕건의 정책"
+   ]
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1190,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1145,
+   "width": 1440,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "전봉준"
+   ]
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1143,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "흥선 대원군과 척화비"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1247,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1245,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 5,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1168,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "임시정부",
+    "민족운동",
+    "신간회",
+    "만세운동"
+   ],
+   "topics": [
+    "대한민국 임시정부",
+    "신간회와 민족 협동 전선"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1166,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1307,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "한성순보",
+    "개화정책"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1305,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "지청천과 한국광복군"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1001,
+   "width": 1440,
+   "answer": 5,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "독립협회",
+    "국채보상"
+   ],
+   "topics": [
+    "독립협회와 만민공동회",
+    "대구에서 시작된 국채 보상 운동"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 999,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "독립군",
+    "김좌진",
+    "청산리",
+    "신흥무관"
+   ],
+   "topics": [
+    "청산리 전투와 어랑촌"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1241,
+   "width": 1440,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1239,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "625전쟁",
+    "북한",
+    "인천상륙"
+   ],
+   "topics": [
+    "6·25 전쟁과 인천 상륙 작전"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1220,
+   "width": 1440,
+   "answer": 4,
+   "score": 1,
+   "era": "현대",
+   "hints": [
+    "정상회담",
+    "북한"
+   ],
+   "topics": [
+    "7·4 남북 공동 성명"
+   ]
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1218,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 2,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "이승만",
+    "민주화",
+    "부정선거",
+    "직선제"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1256,
+   "width": 1440,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1254,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1012,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "임시정부",
+    "독립운동"
+   ],
+   "topics": [
+    "대한민국 임시정부",
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1010,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "삼국시대"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1301,
+   "width": 1440,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1299,
+   "bottom": 2010,
+   "width": 1440,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  }
+ ],
+ "69b": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 309,
+   "bottom": 1253,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "선사",
+    "주먹도끼",
+    "뗀석기",
+    "고인돌"
+   ],
+   "topics": [
+    "구석기 시대와 주먹도끼",
+    "청동기 시대와 고인돌"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1251,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "단군",
+    "영고",
+    "책화"
+   ],
+   "topics": [
+    "고조선과 8조법",
+    "동예의 책화와 무천",
+    "부여의 제천 행사 영고"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 308,
+   "bottom": 1420,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1418,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "진흥왕",
+    "지증왕",
+    "법흥왕"
+   ],
+   "topics": [
+    "신라 진흥왕"
+   ]
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1385,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "사비"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1383,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "을지문덕",
+    "계백",
+    "황산벌"
+   ],
+   "topics": [
+    "살수대첩과 을지문덕",
+    "태조 왕건의 정책",
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1212,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 1210,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "통일신라·발해",
+   "hints": [
+    "해동성국",
+    "정효공주",
+    "9주5소경"
+   ],
+   "topics": [
+    "9주 5소경",
+    "발해의 건국과 해동성국"
+   ]
+  },
+  {
+   "question_no": 9,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1345,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "장용영"
+   ],
+   "topics": [
+    "정조의 친위 부대 장용영"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 1343,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1127,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "강감찬",
+    "귀주",
+    "윤관",
+    "동북9성",
+    "강동6주"
+   ],
+   "topics": [
+    "서희의 외교 담판",
+    "강감찬과 귀주 대첩"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 1125,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "의천",
+    "해동통보"
+   ],
+   "topics": [
+    "숙종과 해동통보"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 948,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "공민왕",
+    "개경",
+    "만적",
+    "공민왕",
+    "강조"
+   ],
+   "topics": [
+    "공민왕의 반원 개혁"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 946,
+   "bottom": 1449,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1447,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "이자겸",
+    "묘청",
+    "팔만대장경",
+    "삼국사기",
+    "최우"
+   ],
+   "topics": [
+    "팔만대장경 조판",
+    "팔만대장경"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1337,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "지눌",
+    "삼국유사",
+    "일연"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1335,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1324,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1322,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1316,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1314,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 772,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 770,
+   "bottom": 1417,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "홍경래",
+    "흥선대원군"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 0,
+   "top": 1415,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1324,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "성종때"
+   ],
+   "topics": [
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 26,
+   "page": 6,
+   "col": 1,
+   "top": 1322,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1217,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "훈민정음",
+    "탕평",
+    "규장각",
+    "균역법",
+    "비변사"
+   ],
+   "topics": [
+    "훈민정음 창제 (세종)",
+    "세종과 훈민정음",
+    "영조의 균역법"
+   ]
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 0,
+   "top": 1215,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "사림",
+    "사화",
+    "효종",
+    "붕당",
+    "조광조",
+    "훈구"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1398,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1396,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "갑오개혁 (1894)",
+    "갑오개혁"
+   ]
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1319,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "신민회"
+   ]
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1317,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1387,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1385,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "독립군",
+    "광복군",
+    "홍범도",
+    "봉오동"
+   ],
+   "topics": [
+    "지청천과 한국광복군"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1396,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "김원봉과 의열단",
+    "청산리 전투와 어랑촌"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1394,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1278,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "신흥무관",
+    "한성순보",
+    "만민공동회"
+   ],
+   "topics": [
+    "독립협회와 만민공동회"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1276,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1258,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "민족운동",
+    "신간회"
+   ],
+   "topics": [
+    "신간회와 민족 협동 전선"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1256,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "헌병경찰"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1226,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "현대",
+   "hints": [
+    "정부수립",
+    "419혁명"
+   ],
+   "topics": [
+    "4·19 혁명"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1224,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "국채보상",
+    "물산장려"
+   ],
+   "topics": [
+    "대구에서 시작된 국채 보상 운동"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1070,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "6·25 전쟁과 인천 상륙 작전"
+   ]
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1068,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "민주화",
+    "부정선거",
+    "직선제"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1084,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1082,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "경국대전",
+    "대동법",
+    "임진왜란"
+   ],
+   "topics": [
+    "경국대전 완성",
+    "대동법 시행",
+    "광종의 과거제와 노비안검법",
+    "대동법",
+    "임진왜란과 수군의 활약"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1060,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "동학농민"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1058,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "최치원"
+   ],
+   "topics": [
+    "최치원의 시무십여조"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1090,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "정선"
+   ]
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1088,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  }
+ ],
+ "73b": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 309,
+   "bottom": 1219,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "고인돌",
+    "비파형"
+   ],
+   "topics": [
+    "청동기 시대와 고인돌"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1217,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "영고",
+    "제천행사",
+    "소도",
+    "사출도"
+   ],
+   "topics": [
+    "고조선과 8조법",
+    "부여의 제천 행사 영고"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 309,
+   "bottom": 1389,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1387,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 737,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "백제",
+    "광개토",
+    "장수왕",
+    "소수림왕"
+   ],
+   "topics": [
+    "광개토대왕의 정복 활동",
+    "고구려 광개토대왕",
+    "고구려 장수왕의 남진 정책"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 735,
+   "bottom": 1436,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "책화"
+   ],
+   "topics": [
+    "동예의 책화와 무천"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 0,
+   "top": 1434,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "가야",
+    "의자왕",
+    "대가야",
+    "웅진"
+   ]
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1192,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "백제",
+    "풍납토성",
+    "사비"
+   ]
+  },
+  {
+   "question_no": 9,
+   "page": 2,
+   "col": 1,
+   "top": 1190,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "대조영",
+    "해동성국"
+   ],
+   "topics": [
+    "발해의 건국과 해동성국"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1257,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "태조 왕건의 정책",
+    "견훤과 후백제"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 0,
+   "top": 1255,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "강동6주"
+   ],
+   "topics": [
+    "서희의 외교 담판",
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1333,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "공민왕",
+    "공민왕"
+   ],
+   "topics": [
+    "공민왕의 반원 개혁"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 3,
+   "col": 1,
+   "top": 1331,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "귀주",
+    "이자겸",
+    "개경"
+   ],
+   "topics": [
+    "강감찬과 귀주 대첩"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1150,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "삼국사기",
+    "삼국유사",
+    "김부식"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1148,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "귀주",
+    "몽골",
+    "처인성"
+   ],
+   "topics": [
+    "살수대첩과 을지문덕",
+    "임진왜란과 수군의 활약"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1274,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1272,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "노비안검법",
+    "해동통보"
+   ],
+   "topics": [
+    "광종의 과거제와 노비안검법",
+    "숙종과 해동통보"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1145,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1143,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "강감찬과 귀주 대첩"
+   ]
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1139,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "발해 무왕과 장문휴"
+   ]
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1137,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "훈민정음"
+   ],
+   "topics": [
+    "훈민정음 창제 (세종)",
+    "세종과 훈민정음"
+   ]
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1352,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "세조"
+   ],
+   "topics": [
+    "불국사와 석굴암"
+   ]
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 1350,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1265,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "계백",
+    "황산벌"
+   ],
+   "topics": [
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 1263,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 26,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1242,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 1240,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "수원화성",
+    "장용영",
+    "규장각"
+   ],
+   "topics": [
+    "정조와 수원 화성",
+    "정조의 친위 부대 장용영"
+   ]
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1278,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "선사"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 1276,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "집현전",
+    "척화비"
+   ],
+   "topics": [
+    "흥선 대원군과 척화비"
+   ]
+  },
+  {
+   "question_no": 30,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 761,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려"
+   ]
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 759,
+   "bottom": 1427,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "삼정의 문란과 삼정이정청"
+   ]
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1425,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "홍경래"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1246,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "독립협회와 만민공동회"
+   ]
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1244,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1070,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "대한제국",
+    "청일전쟁",
+    "통감"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1068,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1110,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1108,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "총독부"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1113,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "국채보상",
+    "임시정부",
+    "민족운동"
+   ],
+   "topics": [
+    "대한민국 임시정부",
+    "대구에서 시작된 국채 보상 운동"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1111,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "독립군"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1173,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "선사"
+   ],
+   "topics": [
+    "1970년대 새마을 운동"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1171,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "한성순보"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1371,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "안중근",
+    "독립군",
+    "홍범도",
+    "봉오동"
+   ]
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1369,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "광복군",
+    "김원봉",
+    "청산리"
+   ],
+   "topics": [
+    "지청천과 한국광복군",
+    "청산리 전투와 어랑촌"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1036,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1034,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1132,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "민주화",
+    "510총선",
+    "인천상륙"
+   ],
+   "topics": [
+    "6·25 전쟁과 인천 상륙 작전"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1130,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "총독부"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1289,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "가야"
+   ]
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1287,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "북한"
+   ],
+   "topics": [
+    "7·4 남북 공동 성명"
+   ]
+  }
+ ],
+ "75b": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 308,
+   "bottom": 1147,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "주먹도끼",
+    "뗀석기",
+    "반달돌칼"
+   ],
+   "topics": [
+    "구석기 시대와 주먹도끼"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1145,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "백제",
+    "광개토"
+   ],
+   "topics": [
+    "광개토대왕의 정복 활동",
+    "고구려 광개토대왕"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 308,
+   "bottom": 998,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "고조선과 8조법",
+    "대한민국 임시정부",
+    "동예의 책화와 무천"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 996,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1226,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "백제",
+    "무령왕",
+    "웅진"
+   ],
+   "topics": [
+    "백제 무령왕릉의 지석"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1224,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "6두품"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1161,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "공민왕의 반원 개혁"
+   ]
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 1159,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "통일신라·발해",
+   "hints": [
+    "장보고",
+    "청해진"
+   ],
+   "topics": [
+    "장보고와 완도 청해진"
+   ]
+  },
+  {
+   "question_no": 9,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 857,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "통일신라·발해",
+   "hints": [
+    "독서삼품",
+    "대조영",
+    "해동성국"
+   ],
+   "topics": [
+    "고조선과 8조법",
+    "발해의 건국과 해동성국"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 855,
+   "bottom": 1422,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "노비안검법",
+    "최승로",
+    "시무28조"
+   ],
+   "topics": [
+    "광종의 과거제와 노비안검법"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 0,
+   "top": 1420,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1381,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "후삼국"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 3,
+   "col": 1,
+   "top": 1379,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "원간섭"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 985,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "공민왕",
+    "공민왕"
+   ],
+   "topics": [
+    "정도전과 조선경국전",
+    "공민왕의 반원 개혁"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 983,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1066,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "몽골",
+    "팔만대장경",
+    "처인성"
+   ],
+   "topics": [
+    "팔만대장경 조판",
+    "팔만대장경"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1064,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "별무반",
+    "동북9성",
+    "강동6주"
+   ],
+   "topics": [
+    "서희의 외교 담판"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1116,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1114,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1213,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1211,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1366,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "서원",
+    "향약"
+   ]
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 1364,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "경국대전",
+    "사화"
+   ],
+   "topics": [
+    "경국대전 완성"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1190,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "장용영",
+    "훈련도감"
+   ],
+   "topics": [
+    "정조의 친위 부대 장용영",
+    "삼별초의 항쟁"
+   ]
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 1188,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "집현전",
+    "균역법"
+   ],
+   "topics": [
+    "영조의 균역법"
+   ]
+  },
+  {
+   "question_no": 26,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1071,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 1069,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 782,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 780,
+   "bottom": 1295,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1293,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1328,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1326,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "삼정의 문란과 삼정이정청"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 989,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 987,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1074,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "민족운동"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1072,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "독립운동",
+    "김원봉",
+    "독립신문"
+   ],
+   "topics": [
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1299,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "신간회와 민족 협동 전선"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1297,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "총독부"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1196,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1194,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "광복군"
+   ],
+   "topics": [
+    "지청천과 한국광복군"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1356,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "임시정부",
+    "독립운동",
+    "김구"
+   ],
+   "topics": [
+    "대한민국 임시정부"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1354,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1247,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1245,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "만세운동",
+    "헌병경찰"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1294,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "한일국교",
+    "좌우합작"
+   ]
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1292,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "현대",
+   "hints": [
+    "민주화",
+    "부정선거",
+    "6월민주",
+    "518민주"
+   ],
+   "topics": [
+    "6월 민주 항쟁"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1061,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "인천상륙"
+   ],
+   "topics": [
+    "6·25 전쟁과 인천 상륙 작전"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1059,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1181,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "북한"
+   ]
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1179,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "강감찬",
+    "귀주"
+   ],
+   "topics": [
+    "살수대첩과 을지문덕",
+    "강감찬과 귀주 대첩",
+    "임진왜란과 수군의 활약"
+   ]
+  }
+ ],
+ "76a": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 308,
+   "bottom": 1275,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "주먹도끼",
+    "민무늬"
+   ],
+   "topics": [
+    "구석기 시대와 주먹도끼"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1273,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "소도",
+    "책화"
+   ],
+   "topics": [
+    "고조선과 8조법",
+    "동예의 책화와 무천"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 308,
+   "bottom": 1028,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "백제",
+    "가야",
+    "관산성"
+   ],
+   "topics": [
+    "백제 성왕"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1026,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1336,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "서원"
+   ],
+   "topics": [
+    "장보고와 완도 청해진"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1334,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "백제",
+    "화랑"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1127,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 1125,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "최치원"
+   ],
+   "topics": [
+    "최치원의 시무십여조"
+   ]
+  },
+  {
+   "question_no": 9,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 797,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "김춘추",
+    "연개소문"
+   ],
+   "topics": [
+    "연개소문의 집권"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 795,
+   "bottom": 1339,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "후백제",
+    "궁예",
+    "견훤"
+   ],
+   "topics": [
+    "견훤과 후백제"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 0,
+   "top": 1337,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1198,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "정중부",
+    "무신정권",
+    "전민변정"
+   ],
+   "topics": [
+    "최충헌의 봉사십조",
+    "공민왕의 반원 개혁"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 3,
+   "col": 1,
+   "top": 1196,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "해동통보"
+   ],
+   "topics": [
+    "숙종과 해동통보"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1187,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "이자겸",
+    "왕규",
+    "강조"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1185,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "강감찬",
+    "몽골",
+    "무신정권"
+   ],
+   "topics": [
+    "서희의 외교 담판",
+    "태조 왕건의 정책",
+    "강감찬과 귀주 대첩"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 874,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "별무반",
+    "동북9성"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 872,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1224,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "쌍기",
+    "의천"
+   ],
+   "topics": [
+    "광종의 과거제와 노비안검법"
+   ]
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1222,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1139,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "조광조",
+    "조의제문"
+   ],
+   "topics": [
+    "무오사화와 조의제문"
+   ]
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1137,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 751,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "사간원",
+    "사헌부"
+   ]
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 749,
+   "bottom": 1348,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 0,
+   "top": 1346,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1228,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 26,
+   "page": 6,
+   "col": 1,
+   "top": 1226,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1232,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 0,
+   "top": 1230,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1275,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "삼정의 문란과 삼정이정청"
+   ]
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1273,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "개항",
+    "임오군란"
+   ]
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1202,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1200,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1158,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1156,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "개항"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1072,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "통감",
+    "일제"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1070,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "식민지",
+    "헌병경찰"
+   ]
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1068,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1066,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "총독부",
+    "독립운동",
+    "독립군",
+    "이봉창",
+    "김원봉"
+   ],
+   "topics": [
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1222,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "신간회"
+   ],
+   "topics": [
+    "신간회와 민족 협동 전선"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1220,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1273,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "독립운동",
+    "광복군"
+   ],
+   "topics": [
+    "지청천과 한국광복군"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1271,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "직지"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1302,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ],
+   "topics": [
+    "1970년대 새마을 운동"
+   ]
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1300,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "총독부"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1003,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1001,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "윤봉길"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1129,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "만적"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1127,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "외환위기",
+    "금모으기"
+   ],
+   "topics": [
+    "외환 위기와 금 모으기 운동"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1069,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1067,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "광종의 과거제와 노비안검법",
+    "발해 무왕과 장문휴"
+   ]
+  }
+ ],
+ "77a": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 308,
+   "bottom": 1272,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "주먹도끼",
+    "뗀석기",
+    "고인돌",
+    "반달돌칼",
+    "민무늬"
+   ],
+   "topics": [
+    "구석기 시대와 주먹도끼",
+    "청동기 시대와 고인돌"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1270,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "고조선과 8조법"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 308,
+   "bottom": 1065,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "제천행사",
+    "소도",
+    "책화"
+   ],
+   "topics": [
+    "동예의 책화와 무천"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1063,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 785,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 783,
+   "bottom": 1425,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "백제",
+    "을지문덕",
+    "김춘추",
+    "연개소문",
+    "기벌포"
+   ],
+   "topics": [
+    "살수대첩과 을지문덕",
+    "연개소문의 집권"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 0,
+   "top": 1423,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "거란"
+   ],
+   "topics": [
+    "부여의 제천 행사 영고"
+   ]
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1304,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 9,
+   "page": 2,
+   "col": 1,
+   "top": 1302,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "서희의 외교 담판",
+    "태조 왕건의 정책"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1145,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "장보고",
+    "청해진"
+   ],
+   "topics": [
+    "계백과 황산벌 전투",
+    "장보고와 완도 청해진"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 0,
+   "top": 1143,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "귀주",
+    "별무반"
+   ],
+   "topics": [
+    "강감찬과 귀주 대첩"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1053,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 13,
+   "page": 3,
+   "col": 1,
+   "top": 1051,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1238,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "태조 왕건의 정책"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1236,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "서원"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1158,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "최충헌의 봉사십조"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1156,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "시무28조",
+    "묘청",
+    "삼국사기",
+    "삼국유사",
+    "강조"
+   ],
+   "topics": [
+    "숙종과 해동통보"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1306,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "이자겸",
+    "삼별초",
+    "공민왕",
+    "공민왕",
+    "강조",
+    "처인성"
+   ],
+   "topics": [
+    "삼별초의 항쟁",
+    "공민왕의 반원 개혁"
+   ]
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1304,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1178,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "훈민정음",
+    "사화",
+    "조의제문"
+   ],
+   "topics": [
+    "훈민정음 창제 (세종)",
+    "세종과 훈민정음",
+    "무오사화와 조의제문"
+   ]
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1176,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "훈련도감",
+    "임진왜란",
+    "서원"
+   ],
+   "topics": [
+    "임진왜란과 수군의 활약"
+   ]
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1101,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 1099,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1277,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 1275,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "숙종과 해동통보"
+   ]
+  },
+  {
+   "question_no": 26,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1064,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "수원화성",
+    "규장각"
+   ],
+   "topics": [
+    "정조와 수원 화성"
+   ]
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 1062,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 730,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "삼정의 문란과 삼정이정청"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 728,
+   "bottom": 1359,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1357,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1205,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "대동법 시행",
+    "대동법"
+   ]
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1203,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "광복군",
+    "민족운동"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1112,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "대한제국",
+    "통감",
+    "일제"
+   ]
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1110,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "독립운동",
+    "독립군",
+    "만민공동회"
+   ],
+   "topics": [
+    "독립협회와 만민공동회"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1075,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1073,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "총독부",
+    "독립운동",
+    "신채호"
+   ],
+   "topics": [
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1362,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "식민지",
+    "헌병경찰"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1360,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "민족운동",
+    "만세운동"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 927,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 925,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "식민지"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1046,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1044,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "임시정부",
+    "독립운동",
+    "독립군",
+    "윤봉길",
+    "김원봉"
+   ],
+   "topics": [
+    "대한민국 임시정부"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1138,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1136,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "국채보상",
+    "일제"
+   ],
+   "topics": [
+    "대구에서 시작된 국채 보상 운동"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1118,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1116,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "정부수립",
+    "좌우합작"
+   ],
+   "topics": [
+    "대한민국 임시정부"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1183,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1181,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 948,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 946,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "백제",
+    "웅진",
+    "사비"
+   ],
+   "topics": [
+    "경국대전 완성"
+   ]
+  }
+ ],
+ "78a": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 309,
+   "bottom": 1274,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "주먹도끼",
+    "뗀석기",
+    "빗살무늬"
+   ],
+   "topics": [
+    "구석기 시대와 주먹도끼",
+    "신석기 시대와 빗살무늬 토기"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1272,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "선사·고조선",
+   "hints": [
+    "고조선",
+    "위만"
+   ],
+   "topics": [
+    "고조선과 8조법",
+    "위만 조선의 중계 무역"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 309,
+   "bottom": 1313,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "영고",
+    "소도",
+    "책화"
+   ],
+   "topics": [
+    "동예의 책화와 무천",
+    "부여의 제천 행사 영고"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1311,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "웅진",
+    "관산성"
+   ],
+   "topics": [
+    "백제 성왕"
+   ]
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1120,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "고조선과 8조법",
+    "동예의 책화와 무천"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1118,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "부여의"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1310,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "백제",
+    "가야",
+    "광개토",
+    "을지문덕",
+    "계백",
+    "황산벌",
+    "진흥왕",
+    "대가야"
+   ],
+   "topics": [
+    "광개토대왕의 정복 활동",
+    "고구려 광개토대왕",
+    "신라 진흥왕",
+    "살수대첩과 을지문덕",
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 1308,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 9,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1170,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 1168,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "대조영",
+    "후삼국",
+    "궁예"
+   ],
+   "topics": [
+    "발해의 건국과 해동성국"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1131,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "쌍기"
+   ],
+   "topics": [
+    "광종의 과거제와 노비안검법",
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 1129,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "벽란도",
+    "해동통보"
+   ],
+   "topics": [
+    "숙종과 해동통보"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1005,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "윤관",
+    "동북9성"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 1003,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1243,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 1241,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "개경",
+    "만적"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1102,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "삼국유사",
+    "강조"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 1100,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "시무28조",
+    "정중부",
+    "문벌"
+   ]
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1157,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 1155,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 21,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 709,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "훈민정음",
+    "서원",
+    "향약"
+   ],
+   "topics": [
+    "훈민정음 창제 (세종)",
+    "세종과 훈민정음"
+   ]
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 707,
+   "bottom": 1439,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 1437,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "장용영",
+    "홍경래",
+    "병인양요"
+   ],
+   "topics": [
+    "정조의 친위 부대 장용영"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1261,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "탕평",
+    "서원"
+   ]
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 1259,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 26,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1290,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 1288,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "수령",
+    "향약"
+   ]
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 964,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "개항"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 962,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 30,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1105,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "개항",
+    "신민회"
+   ]
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 1103,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "삼정의 문란과 삼정이정청"
+   ]
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 800,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 798,
+   "bottom": 1364,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1362,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1287,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "임시정부",
+    "독립운동",
+    "의열단"
+   ],
+   "topics": [
+    "대한민국 임시정부",
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1285,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1219,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1217,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "독립운동",
+    "신간회"
+   ],
+   "topics": [
+    "신간회와 민족 협동 전선"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1205,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1203,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1125,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "조선어학회"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1123,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "광복군",
+    "김원봉",
+    "청산리"
+   ],
+   "topics": [
+    "지청천과 한국광복군",
+    "청산리 전투와 어랑촌"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1262,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1260,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1182,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "현대",
+   "hints": [
+    "북한"
+   ]
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1180,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "민주화",
+    "부정선거",
+    "직선제"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1226,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1224,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1052,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "정상회담",
+    "북한"
+   ],
+   "topics": [
+    "7·4 남북 공동 성명"
+   ]
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1050,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "임진왜란과 수군의 활약"
+   ]
+  }
+ ],
+ "79a": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 309,
+   "bottom": 1137,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "주먹도끼",
+    "뗀석기",
+    "빗살무늬",
+    "고인돌"
+   ],
+   "topics": [
+    "구석기 시대와 주먹도끼",
+    "신석기 시대와 빗살무늬 토기",
+    "청동기 시대와 고인돌"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1135,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "철기",
+    "영고",
+    "소도"
+   ],
+   "topics": [
+    "고조선과 8조법",
+    "부여의 제천 행사 영고"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 309,
+   "bottom": 1101,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "백제",
+    "광개토"
+   ],
+   "topics": [
+    "광개토대왕의 정복 활동",
+    "고구려 광개토대왕",
+    "견훤과 후백제"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1099,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1032,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1030,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "백제"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 784,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 782,
+   "bottom": 1391,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "신문왕"
+   ],
+   "topics": [
+    "신문왕과 전제 왕권 강화"
+   ]
+  },
+  {
+   "question_no": 9,
+   "page": 2,
+   "col": 1,
+   "top": 1389,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 938,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "최치원",
+    "청해진",
+    "후백제"
+   ],
+   "topics": [
+    "최치원의 시무십여조",
+    "견훤과 후백제",
+    "장보고와 완도 청해진"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 0,
+   "top": 936,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1209,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 13,
+   "page": 3,
+   "col": 1,
+   "top": 1207,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "최승로",
+    "시무28조",
+    "거란",
+    "강감찬",
+    "귀주",
+    "윤관",
+    "별무반",
+    "개경",
+    "강조"
+   ],
+   "topics": [
+    "강감찬과 귀주 대첩"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1194,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "쌍기",
+    "이자겸",
+    "묘청",
+    "김부식",
+    "개경",
+    "만적",
+    "최우"
+   ],
+   "topics": [
+    "서희의 외교 담판",
+    "광종의 과거제와 노비안검법"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1192,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "일연"
+   ],
+   "topics": [
+    "고조선과 8조법"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1260,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1258,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "개경"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 950,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "서원",
+    "향약"
+   ]
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 948,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "집현전"
+   ]
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1041,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1039,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1173,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 1171,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "장용영",
+    "균역법",
+    "인조"
+   ],
+   "topics": [
+    "정조의 친위 부대 장용영",
+    "영조의 균역법"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1255,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 1253,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 26,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1104,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 1102,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1238,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "규장각",
+    "서원"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 1236,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "흥선 대원군과 척화비"
+   ]
+  },
+  {
+   "question_no": 30,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1337,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "개화정책"
+   ]
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 1335,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 793,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "대한제국"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 791,
+   "bottom": 1296,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "갑신정변",
+    "을사늑약"
+   ]
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1294,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "한성순보"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1223,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1221,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "총독부",
+    "독립운동",
+    "독립군",
+    "만민공동회"
+   ],
+   "topics": [
+    "독립협회와 만민공동회"
+   ]
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1006,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "식민지"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1004,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1003,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "통감",
+    "신간회",
+    "식민지"
+   ],
+   "topics": [
+    "고조선과 8조법",
+    "신간회와 민족 협동 전선"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1001,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1148,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1146,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1162,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1160,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "청산리"
+   ],
+   "topics": [
+    "청산리 전투와 어랑촌"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1254,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1252,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1165,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1163,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "민주화",
+    "부정선거",
+    "유신체제",
+    "직선제"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1166,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "북한"
+   ],
+   "topics": [
+    "7·4 남북 공동 성명"
+   ]
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1164,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "임진왜란",
+    "인조",
+    "숙종"
+   ],
+   "topics": [
+    "임진왜란과 수군의 활약"
+   ]
+  }
+ ],
+ "79b": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 309,
+   "bottom": 1320,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1318,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "고조선과 8조법"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 309,
+   "bottom": 1308,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "백제"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1306,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "가야",
+    "한강유역",
+    "화랑",
+    "금관가야"
+   ]
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1406,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "고구려",
+    "고분벽화"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1404,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1415,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "백제",
+    "삼국시대"
+   ]
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 1413,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "삼국",
+   "hints": [
+    "김유신",
+    "김춘추",
+    "연개소문"
+   ],
+   "topics": [
+    "연개소문의 집권"
+   ]
+  },
+  {
+   "question_no": 9,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1285,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 1283,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "후삼국"
+   ],
+   "topics": [
+    "태조 왕건의 정책"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 769,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "개경"
+   ],
+   "topics": [
+    "9주 5소경"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 767,
+   "bottom": 1439,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "거란",
+    "강감찬",
+    "귀주"
+   ],
+   "topics": [
+    "서희의 외교 담판",
+    "강감찬과 귀주 대첩"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 3,
+   "col": 1,
+   "top": 1437,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "최승로",
+    "시무28조",
+    "정중부",
+    "삼별초"
+   ],
+   "topics": [
+    "삼별초의 항쟁"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1340,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "의천",
+    "지눌"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1338,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "훈련도감"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1218,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "전시과"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1216,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "삼국사기",
+    "삼국유사",
+    "김부식"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1452,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "발해의 건국과 해동성국"
+   ]
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1450,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "동북9성",
+    "개경"
+   ],
+   "topics": [
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 786,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "경국대전",
+    "동의보감"
+   ],
+   "topics": [
+    "경국대전 완성"
+   ]
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 784,
+   "bottom": 1451,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "훈민정음",
+    "규장각"
+   ],
+   "topics": [
+    "훈민정음 창제 (세종)",
+    "세종과 훈민정음"
+   ]
+  },
+  {
+   "question_no": 22,
+   "page": 5,
+   "col": 1,
+   "top": 1449,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "서원",
+    "향약"
+   ]
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1167,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "인조",
+    "조광조"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 0,
+   "top": 1165,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "김홍도",
+    "신윤복"
+   ]
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1285,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 26,
+   "page": 6,
+   "col": 1,
+   "top": 1283,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "홍경래"
+   ]
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1071,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "수원화성"
+   ],
+   "topics": [
+    "정조와 수원 화성"
+   ]
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 0,
+   "top": 1069,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "세조",
+    "대동법"
+   ],
+   "topics": [
+    "대동법 시행",
+    "대동법"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1268,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "강화도조약",
+    "갑오개혁"
+   ],
+   "topics": [
+    "갑오개혁 (1894)",
+    "갑오개혁"
+   ]
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1266,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "개화정책"
+   ]
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1239,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "전봉준"
+   ]
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1237,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1333,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1331,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "1970년대 새마을 운동"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1276,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1274,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "의열단",
+    "김원봉"
+   ],
+   "topics": [
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1097,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "통감",
+    "일제",
+    "신간회"
+   ],
+   "topics": [
+    "신간회와 민족 협동 전선"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1095,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "국채보상",
+    "일제",
+    "헌병경찰"
+   ],
+   "topics": [
+    "대구에서 시작된 국채 보상 운동"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1055,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "산미증식"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1053,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1176,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "임시정부",
+    "청산리"
+   ],
+   "topics": [
+    "대한민국 임시정부",
+    "김원봉과 의열단",
+    "청산리 전투와 어랑촌"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1174,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1354,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "안중근",
+    "윤봉길",
+    "민족운동"
+   ]
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1352,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1153,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "510총선"
+   ]
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1151,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1307,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "이승만",
+    "민주화",
+    "부정선거",
+    "유신체제",
+    "직선제"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1305,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1154,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "정상회담",
+    "북한"
+   ],
+   "topics": [
+    "제2차 남북 정상 회담과 10·4 선언",
+    "7·4 남북 공동 성명"
+   ]
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1152,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  }
+ ],
+ "80a": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 308,
+   "bottom": 1328,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "고인돌"
+   ],
+   "topics": [
+    "청동기 시대와 고인돌"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1326,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "무천",
+    "소도"
+   ],
+   "topics": [
+    "고조선과 8조법",
+    "동예의 책화와 무천"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 308,
+   "bottom": 1208,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "삼국",
+   "hints": [
+    "무령왕"
+   ],
+   "topics": [
+    "백제 무령왕릉의 지석"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1206,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "불국사와 석굴암"
+   ]
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 691,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "삼국",
+   "hints": [
+    "을지문덕",
+    "계백",
+    "황산벌"
+   ],
+   "topics": [
+    "살수대첩과 을지문덕",
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 689,
+   "bottom": 1326,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "통일신라·발해",
+   "hints": [
+    "독서삼품",
+    "호족",
+    "김흠돌"
+   ],
+   "topics": [
+    "광종의 과거제와 노비안검법",
+    "거칠부와 국사 편찬"
+   ]
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 0,
+   "top": 1324,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [
+    "장보고",
+    "청해진"
+   ],
+   "topics": [
+    "숙종과 해동통보",
+    "장보고와 완도 청해진"
+   ]
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 1078,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [
+    "소도"
+   ],
+   "topics": [
+    "발해의 건국과 해동성국"
+   ]
+  },
+  {
+   "question_no": 9,
+   "page": 2,
+   "col": 1,
+   "top": 1076,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [
+    "선사"
+   ],
+   "topics": [
+    "팔만대장경 조판",
+    "팔만대장경"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1074,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 0,
+   "top": 1072,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "최승로",
+    "시무28조",
+    "신돈",
+    "삼국사기",
+    "김부식",
+    "전민변정"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 986,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "개경",
+    "강조"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 3,
+   "col": 1,
+   "top": 984,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1229,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1227,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": [
+    "이자겸",
+    "묘청",
+    "만적",
+    "최우",
+    "경대승"
+   ]
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1113,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "고려",
+   "hints": [
+    "무신정권",
+    "강조"
+   ]
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1111,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "흥선 대원군과 척화비"
+   ]
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1193,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1191,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 1289,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 1287,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "훈민정음",
+    "경국대전",
+    "붕당"
+   ],
+   "topics": [
+    "경국대전 완성",
+    "훈민정음 창제 (세종)",
+    "세종과 훈민정음"
+   ]
+  },
+  {
+   "question_no": 22,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 735,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "비변사",
+    "삼정이정청"
+   ],
+   "topics": [
+    "삼정의 문란과 삼정이정청",
+    "삼별초의 항쟁"
+   ]
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 733,
+   "bottom": 1294,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "조선",
+   "hints": [
+    "정약용",
+    "조광조"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 0,
+   "top": 1292,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "조선",
+   "hints": [
+    "정도전",
+    "태종이",
+    "규장각",
+    "광해군"
+   ],
+   "topics": [
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1170,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "고려",
+   "hints": [
+    "벽란도"
+   ]
+  },
+  {
+   "question_no": 26,
+   "page": 6,
+   "col": 1,
+   "top": 1168,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1187,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 0,
+   "top": 1185,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "조선",
+   "hints": [
+    "규장각",
+    "흥선대원군"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1183,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "개항",
+    "통감",
+    "개화정책"
+   ]
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1181,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1144,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "이승만"
+   ]
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1142,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "대한제국",
+    "산미증식",
+    "만민공동회"
+   ],
+   "topics": [
+    "독립협회와 만민공동회"
+   ]
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1187,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1185,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "홍범도",
+    "봉오동"
+   ]
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1222,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "식민지",
+    "헌병경찰"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1220,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1105,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [
+    "안중근",
+    "독립군",
+    "청산리",
+    "독립신문"
+   ],
+   "topics": [
+    "지청천과 한국광복군",
+    "청산리 전투와 어랑촌"
+   ]
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1103,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "광복군",
+    "민족운동",
+    "신간회",
+    "의열단"
+   ],
+   "topics": [
+    "신간회와 민족 협동 전선",
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1095,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1093,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "일제",
+    "독립운동",
+    "독립군",
+    "광복군"
+   ],
+   "topics": [
+    "지청천과 한국광복군"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1016,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "근대",
+   "hints": [
+    "일제"
+   ]
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1014,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "독립운동",
+    "민족운동"
+   ]
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1127,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "해방이후",
+    "정부수립",
+    "좌우합작"
+   ],
+   "topics": [
+    "대한민국 임시정부"
+   ]
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1125,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "현대",
+   "hints": [
+    "북한",
+    "인천상륙"
+   ],
+   "topics": [
+    "6·25 전쟁과 인천 상륙 작전"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1116,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "검토 필요",
+   "hints": []
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1114,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "민주화",
+    "유신체제"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1133,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": [
+    "총독부"
+   ]
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1131,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "현대",
+   "hints": [
+    "정상회담"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1202,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "현대",
+   "hints": [
+    "외환위기"
+   ]
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1200,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "검토 필요",
+   "hints": [],
+   "topics": [
+    "청동기 시대와 고인돌",
+    "공민왕의 반원 개혁",
+    "임진왜란과 수군의 활약"
+   ]
+  }
+ ],
+ "81a": [
+  {
+   "question_no": 1,
+   "page": 1,
+   "col": 0,
+   "top": 308,
+   "bottom": 1262,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [],
+   "topics": [
+    "신석기 시대와 빗살무늬 토기",
+    "청동기 시대와 고인돌"
+   ]
+  },
+  {
+   "question_no": 2,
+   "page": 1,
+   "col": 0,
+   "top": 1260,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "선사·고조선",
+   "hints": [],
+   "topics": [
+    "위만 조선의 중계 무역"
+   ]
+  },
+  {
+   "question_no": 3,
+   "page": 1,
+   "col": 1,
+   "top": 308,
+   "bottom": 1252,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "선사·고조선",
+   "hints": [],
+   "topics": [
+    "동예의 책화와 무천"
+   ]
+  },
+  {
+   "question_no": 4,
+   "page": 1,
+   "col": 1,
+   "top": 1250,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "삼국",
+   "hints": []
+  },
+  {
+   "question_no": 5,
+   "page": 2,
+   "col": 0,
+   "top": 130,
+   "bottom": 1041,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "삼국",
+   "hints": [],
+   "topics": [
+    "고구려 장수왕의 남진 정책",
+    "살수대첩과 을지문덕",
+    "연개소문의 집권"
+   ]
+  },
+  {
+   "question_no": 6,
+   "page": 2,
+   "col": 0,
+   "top": 1039,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "삼국",
+   "hints": []
+  },
+  {
+   "question_no": 7,
+   "page": 2,
+   "col": 1,
+   "top": 130,
+   "bottom": 762,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "삼국",
+   "hints": [],
+   "topics": [
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 8,
+   "page": 2,
+   "col": 1,
+   "top": 760,
+   "bottom": 1373,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "통일신라·발해",
+   "hints": [],
+   "topics": [
+    "불국사와 석굴암",
+    "최치원의 시무십여조"
+   ]
+  },
+  {
+   "question_no": 9,
+   "page": 2,
+   "col": 1,
+   "top": 1371,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [],
+   "topics": [
+    "계백과 황산벌 전투"
+   ]
+  },
+  {
+   "question_no": 10,
+   "page": 3,
+   "col": 0,
+   "top": 130,
+   "bottom": 1216,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "통일신라·발해",
+   "hints": [],
+   "topics": [
+    "발해 무왕과 장문휴"
+   ]
+  },
+  {
+   "question_no": 11,
+   "page": 3,
+   "col": 0,
+   "top": 1214,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 3,
+   "era": "고려",
+   "hints": [],
+   "topics": [
+    "광종의 과거제와 노비안검법",
+    "숙종과 해동통보"
+   ]
+  },
+  {
+   "question_no": 12,
+   "page": 3,
+   "col": 1,
+   "top": 130,
+   "bottom": 1134,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "고려",
+   "hints": [],
+   "topics": [
+    "최충헌의 봉사십조"
+   ]
+  },
+  {
+   "question_no": 13,
+   "page": 3,
+   "col": 1,
+   "top": 1132,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": [],
+   "topics": [
+    "서희의 외교 담판",
+    "팔만대장경 조판",
+    "팔만대장경"
+   ]
+  },
+  {
+   "question_no": 14,
+   "page": 4,
+   "col": 0,
+   "top": 130,
+   "bottom": 1193,
+   "width": 1483,
+   "answer": 2,
+   "score": 1,
+   "era": "고려",
+   "hints": [],
+   "topics": [
+    "광종의 과거제와 노비안검법"
+   ]
+  },
+  {
+   "question_no": 15,
+   "page": 4,
+   "col": 0,
+   "top": 1191,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "고려",
+   "hints": []
+  },
+  {
+   "question_no": 16,
+   "page": 4,
+   "col": 1,
+   "top": 130,
+   "bottom": 1133,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "고려",
+   "hints": []
+  },
+  {
+   "question_no": 17,
+   "page": 4,
+   "col": 1,
+   "top": 1131,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "고려",
+   "hints": []
+  },
+  {
+   "question_no": 18,
+   "page": 5,
+   "col": 0,
+   "top": 130,
+   "bottom": 1223,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "고려",
+   "hints": []
+  },
+  {
+   "question_no": 19,
+   "page": 5,
+   "col": 0,
+   "top": 1221,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "조선",
+   "hints": [],
+   "topics": [
+    "정도전과 조선경국전"
+   ]
+  },
+  {
+   "question_no": 20,
+   "page": 5,
+   "col": 1,
+   "top": 130,
+   "bottom": 743,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": []
+  },
+  {
+   "question_no": 21,
+   "page": 5,
+   "col": 1,
+   "top": 741,
+   "bottom": 1417,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "조선",
+   "hints": [],
+   "topics": [
+    "경국대전 완성",
+    "무오사화와 조의제문"
+   ]
+  },
+  {
+   "question_no": 22,
+   "page": 5,
+   "col": 1,
+   "top": 1415,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "조선",
+   "hints": []
+  },
+  {
+   "question_no": 23,
+   "page": 6,
+   "col": 0,
+   "top": 130,
+   "bottom": 1084,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "조선",
+   "hints": [],
+   "topics": [
+    "정조의 친위 부대 장용영"
+   ]
+  },
+  {
+   "question_no": 24,
+   "page": 6,
+   "col": 0,
+   "top": 1082,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "조선",
+   "hints": []
+  },
+  {
+   "question_no": 25,
+   "page": 6,
+   "col": 1,
+   "top": 130,
+   "bottom": 1256,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "조선",
+   "hints": []
+  },
+  {
+   "question_no": 26,
+   "page": 6,
+   "col": 1,
+   "top": 1254,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "조선",
+   "hints": [],
+   "topics": [
+    "삼정의 문란과 삼정이정청"
+   ]
+  },
+  {
+   "question_no": 27,
+   "page": 7,
+   "col": 0,
+   "top": 130,
+   "bottom": 1368,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": []
+  },
+  {
+   "question_no": 28,
+   "page": 7,
+   "col": 0,
+   "top": 1366,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "조선",
+   "hints": [],
+   "topics": [
+    "흥선 대원군과 척화비"
+   ]
+  },
+  {
+   "question_no": 29,
+   "page": 7,
+   "col": 1,
+   "top": 130,
+   "bottom": 1352,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 30,
+   "page": 7,
+   "col": 1,
+   "top": 1350,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 31,
+   "page": 8,
+   "col": 0,
+   "top": 130,
+   "bottom": 1157,
+   "width": 1483,
+   "answer": 5,
+   "score": 3,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 32,
+   "page": 8,
+   "col": 0,
+   "top": 1155,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 33,
+   "page": 8,
+   "col": 1,
+   "top": 130,
+   "bottom": 1152,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 34,
+   "page": 8,
+   "col": 1,
+   "top": 1150,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 3,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 35,
+   "page": 9,
+   "col": 0,
+   "top": 130,
+   "bottom": 1022,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": [],
+   "topics": [
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 36,
+   "page": 9,
+   "col": 0,
+   "top": 1020,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 4,
+   "score": 1,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 37,
+   "page": 9,
+   "col": 1,
+   "top": 130,
+   "bottom": 1132,
+   "width": 1483,
+   "answer": 4,
+   "score": 2,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 38,
+   "page": 9,
+   "col": 1,
+   "top": 1130,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 1,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 39,
+   "page": 10,
+   "col": 0,
+   "top": 130,
+   "bottom": 1175,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 40,
+   "page": 10,
+   "col": 0,
+   "top": 1173,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 1,
+   "score": 1,
+   "era": "근대",
+   "hints": [],
+   "topics": [
+    "지청천과 한국광복군",
+    "청산리 전투와 어랑촌"
+   ]
+  },
+  {
+   "question_no": 41,
+   "page": 10,
+   "col": 1,
+   "top": 130,
+   "bottom": 1094,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 42,
+   "page": 10,
+   "col": 1,
+   "top": 1092,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 43,
+   "page": 11,
+   "col": 0,
+   "top": 130,
+   "bottom": 1092,
+   "width": 1483,
+   "answer": 1,
+   "score": 2,
+   "era": "근대",
+   "hints": []
+  },
+  {
+   "question_no": 44,
+   "page": 11,
+   "col": 0,
+   "top": 1090,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 3,
+   "era": "근대",
+   "hints": [],
+   "topics": [
+    "김원봉과 의열단"
+   ]
+  },
+  {
+   "question_no": 45,
+   "page": 11,
+   "col": 1,
+   "top": 130,
+   "bottom": 1170,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "현대",
+   "hints": [],
+   "topics": [
+    "5·10 총선거 (1948)"
+   ]
+  },
+  {
+   "question_no": 46,
+   "page": 11,
+   "col": 1,
+   "top": 1168,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 5,
+   "score": 2,
+   "era": "현대",
+   "hints": [],
+   "topics": [
+    "1970년대 새마을 운동"
+   ]
+  },
+  {
+   "question_no": 47,
+   "page": 12,
+   "col": 0,
+   "top": 130,
+   "bottom": 1218,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "현대",
+   "hints": []
+  },
+  {
+   "question_no": 48,
+   "page": 12,
+   "col": 0,
+   "top": 1216,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 3,
+   "score": 2,
+   "era": "현대",
+   "hints": [],
+   "topics": [
+    "외환 위기와 금 모으기 운동"
+   ]
+  },
+  {
+   "question_no": 49,
+   "page": 12,
+   "col": 1,
+   "top": 130,
+   "bottom": 1036,
+   "width": 1483,
+   "answer": 4,
+   "score": 3,
+   "era": "현대",
+   "hints": [],
+   "topics": [
+    "제2차 남북 정상 회담과 10·4 선언"
+   ]
+  },
+  {
+   "question_no": 50,
+   "page": 12,
+   "col": 1,
+   "top": 1034,
+   "bottom": 2010,
+   "width": 1483,
+   "answer": 2,
+   "score": 2,
+   "era": "근대",
+   "hints": [],
+   "topics": [
+    "대구에서 시작된 국채 보상 운동",
+    "공민왕의 반원 개혁"
+   ]
+  }
+ ]
+}

@@ -7,7 +7,7 @@
 <style>
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{margin:auto;padding:30px 5% 80px;max-width:1200px;background:#f7f7f1;color:#203b35;font:16px/1.7 "Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:auto;padding:24px clamp(16px,3vw,64px) 80px;width:100%;min-height:100vh;background:#f7f7f1;color:#203b35;font:16px/1.7 "Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 h1,h2,h3,p{margin:0 0 14px}
 h1{font: bold 32px Georgia,serif;letter-spacing:-2px;display:flex;align-items:center;gap:12px}
 #homeBtn {
@@ -38,13 +38,14 @@ details,article,#libraryTab,#examInfoTab,#quizTab{background:white;border-radius
 #tutor{background:linear-gradient(110deg,#103e38,#216858);color:white;padding:25px 28px;position:relative;overflow:hidden}
 #tutor:before{content:"";position:absolute;right:-28px;top:-75px;width:230px;height:230px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 9px,#ffffff15 10px 11px);pointer-events:none}
 #tutor summary{font-size:20px}
+#levels{margin-bottom:14px}
 #tutor form,nav,#filters,.row{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
 #tutor form{margin-top:15px;color:#193e36}
 #tutor input{flex:1;min-width:150px;padding:12px}
 #tutor button{background:#f3d599;color:#243b33;padding:12px 18px;border:0}
 #askResult{white-space:pre-wrap;margin-top:10px}
 nav button{background:transparent;border-color:transparent;font-size:16px}
-#itemsContainer{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px;align-items:start}
+#itemsContainer{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,clamp(300px,23vw,410px)),1fr));gap:16px;align-items:start}
 article small,#countText{color:#59746a;font-weight:600}
 article h3{margin-top:7px}
 article details{padding:10px 0 0;border:0;border-top:1px solid #e1e7df;border-radius:0;font-size:14px}
@@ -57,9 +58,19 @@ table{border-collapse:collapse;min-width:660px}
 td,th{border:1px solid #dce4dc}th{background:#eef3ef}
 #examInfoTab{overflow:auto}
 #historyMap{border-radius:12px;background:#edf2eb}
-#eraChartWrap{margin-top:20px}
+#eraChartWrap{margin:0 0 22px;padding:16px}
+#eraChartWrap summary{font-size:18px}
+#topEras{background:#edf6f1;color:#114f42;padding:10px 12px;border-radius:8px;line-height:1.65;word-break:keep-all}
+#topEras:empty{display:none}
+#chart{display:grid;grid-template-columns:max-content minmax(30px,1fr);align-items:center;gap:6px 12px}
+#chart p{margin:0;font-size:14px}
+#projectTab>details{margin-top:12px}
+#projectTab article{min-height:0}
+#projectTab article p{min-height:0;line-height:1.7}
+@media(max-width:480px){#chart p{font-size:12px}#eraChartWrap{padding:10px}#topEras{font-size:13px}}
 .bar{display:flex;height:38px;margin-bottom:10px}
 .bar span{text-align:center;line-height:38px;font-size:13px;color:white}
+@media(min-width:1200px){body{font-size:clamp(16px,1vw,19px)}#tutor summary{font-size:1.3em}#tutor input,#tutor select,#tutor button,nav button,#studyTab button{font-size:1rem}#tutor{padding:clamp(26px,2vw,40px)}#itemsContainer{gap:20px}article h3{font-size:1.2em}h1{font-size:clamp(32px,2vw,40px)}}
 @media(max-width:600px){body{padding:18px 12px}nav button{font-size:14px;padding:7px}#tutor,#quizTab,#examInfoTab{padding:15px}article p{min-height:0}.bar span{font-size:11px}}
 </style></head>
 <body>
@@ -227,10 +238,16 @@ box.append(title, info, answer, source, helpfulBtn);
 <button onclick="showTab('quiz')">기출 &amp; 출제경향</button>
 <button onclick="showTab('library')">도서관 검색</button>
 <button onclick="showTab('examInfo')">시험 정보(지도)</button>
+<button onclick="showTab('project')">모두의 한국사 소개</button>
 </nav><hr>
   <!-- 탭 1: 학습 -->
   <div id="studyTab">
     <h2>시대별 학습</h2>
+    <div id="levels" class="row" role="group" aria-label="학습 자료 선택">
+      <button type="button" onclick="selectLevel('전체 자료')">전체 자료</button>
+      <button type="button" onclick="selectLevel('기본')">기본</button>
+      <button type="button" onclick="selectLevel('심화')">심화</button>
+    </div>
     <div id="filters">
       <button type="button" onclick="loadItems('')">전체</button>
       <button type="button" onclick="loadItems('선사·고조선')">선사·고조선</button>
@@ -248,16 +265,46 @@ box.append(title, info, answer, source, helpfulBtn);
 
   <!-- 탭 2: 기출 & 출제경향 -->
   <div id="quizTab" hidden>
+<div id="quizLevels" class="row" style="margin-bottom:14px" role="group" aria-label="시험 종류">
+  <button type="button" onclick="selectQuizLevel('기본')">기본</button>
+  <button type="button" onclick="selectQuizLevel('심화')">심화</button>
+  <select aria-label="시험 회차" id="round" onchange="loadQuiz()"></select>
+</div>
+<details id="eraChartWrap" open>
+    <summary id="chartTitle">시대별 출제 비율</summary>
+    <p id="chartBase"></p>
+    <p id="topEras"></p>
+    <div id="chart"></div>
+</details>
+<details id="series" hidden style="margin-top:12px">
+  <summary>8회분 누적 및 회차별 변화</summary>
+  <p><select id="trendEra" aria-label="비교할 시대" onchange="drawSeries()"></select></p>
+  <p id="seriesBase"></p><div id="seriesBars"></div>
+  <small>앱 자체 분류입니다. 검토가 필요한 문항도 전체 문항 수에 포함합니다.</small>
+</details>
 <h2>한능검 연습문제</h2>
-<div class="row"><select aria-label="문제 선택" id="round" onchange="loadQuiz()">
-<option value="81 심화">81회 심화</option>
-  <option value="79 기본">79회 기본</option><option value="79 심화">79회 심화</option><option value="78 기본">78회 기본</option></select>
-<span id="quizProgress"></span></div><hr>
+<p id="paperScore" aria-live="polite"></p>
+<div class="row"><span id="quizProgress"></span></div><hr>
 <div id="quizQuestion"></div><div id="quizChoices"></div>
 <div class="row"><button id="prev" onclick="prevQuiz()">이전 5문제</button>
 <button id="next" onclick="nextQuiz()">다음 5문제</button></div>
+</div>
+<div id="projectTab" hidden>
+  <article>
+    <h2>모두의 한국사 앱 소개</h2>
+    <p>모두의 한국사는 한국사가 궁금한 분과 한국사능력검정시험을 준비하는 분을 위한 역사 정보·학습 서비스입니다.</p>
+    <p>“고구려는 왜 신라를 도왔을까?”처럼 평소 궁금했던 질문에서 시작해 보세요. <strong>학습</strong>에서 시대별 인물과 사건을 살펴보고, <strong>AI 한국사 튜터</strong>에게 사건의 배경과 그 뒤에 일어난 변화를 물어볼 수 있어요.</p>
+    <p>인물이나 사건의 이름이 기억나지 않으면 키워드 칸을 비우고 아는 단서만 적어 보세요. 더 깊이 알아보고 싶은 주제는 <strong>도서관 검색</strong>에서 관련 책을 찾아보세요.</p>
+    <p>시험을 준비한다면 <strong>기출 &amp; 출제경향</strong>에서 시대별 출제 비율을 보고 회차별 문제를 풀 수 있어요. 시험일과 접수 기간은 <strong>시험 정보(지도)</strong>에서 확인하세요.</p>
+    <p>AI 답변에는 오류가 있을 수 있어요. 중요한 연도와 사건은 참고 자료와 대조해 주세요.</p>
+  </article>
+  <details>
+    <summary>AI 튜터의 참고 자료는 어떻게 고르나요?</summary>
+    <p>질문에 나온 인물이나 사건의 이름과 입력한 키워드를 찾아보고, 질문과 의미가 비슷한 자료도 함께 검색합니다. 이 중 최대 세 건을 골라 답변 아래에 제목을 표시합니다.</p>
+    <p>원하는 내용과 다르다면 시대나 나라를 덧붙여 보세요. 예를 들어 ‘김유신’ 대신 ‘신라의 김유신은 황산벌 전투에서 어떤 역할을 했나요?’라고 물어볼 수 있어요.</p>
+  </details>
 <!-- AI 모델별 성능 비교 그래프 -->
-<details id="modelChartWrap" open>
+<details id="modelChartWrap">
     <summary>AI 모델별 시대 분류 정확도 비교</summary>
 
     <p>한국사능력검정시험 제81회 심화 47문항 기준</p>
@@ -267,7 +314,7 @@ box.append(title, info, answer, source, helpfulBtn);
     <p>자체 시대 분류 기준표에 따른 실험 결과입니다.</p>
 </details>
 <!-- AI 튜터 평가 결과 -->
-<details open id="tutorEval">
+<details id="tutorEval">
   <summary>AI 튜터 답변 및 검색 평가</summary>
   <p id="evalStatus">평가 결과를 불러오는 중입니다.</p>
   <div id="evalBars"></div>
@@ -322,11 +369,7 @@ box.append(title, info, answer, source, helpfulBtn);
 </script>
 
 
-<details id="eraChartWrap" open>
-    <summary>시대별 출제 비율</summary>
-    <p>한국사능력검정시험 제81회 심화 50문항 기준</p>
-    <div id="chart"></div>
-</details>
+
 </div>
   <!-- 탭 3: 도서관 검색 -->
  <div id="libraryTab" hidden>
@@ -559,13 +602,13 @@ if (location.hostname.endsWith(".onrender.com")) {
       return response;
     }
     function showTab(name){
-      const names = ["study","quiz","library","examInfo"];
+      const names = ["study","quiz","library","examInfo","project"];
       if(!names.includes(name)) return;
       names.forEach((key,i)=>{
         $(key+"Tab").hidden=key!==name;
         document.querySelectorAll("nav button")[i].classList.toggle("active",key===name);
       });
-      if(name==="quiz" && !quizLoaded) loadQuiz();
+      if(name==="quiz" && !quizLoaded) selectQuizLevel($("round").value.split(" ")[1] || studyLevel);
       if(name==="examInfo"){
         loadSchedules();
         if(mapInstance) mapInstance.invalidateSize();
@@ -589,20 +632,66 @@ if (location.hostname.endsWith(".onrender.com")) {
       $("askInput").focus();
       window.scrollTo(0,0);
     }
-    let studyVersion=0;
+    let studyVersion=0, studyLevel="심화", studyEra="";
+    function selectLevel(level){
+      studyLevel=level;
+      loadItems(studyEra);
+    }
+    async function openExam(round,no,level){
+      await selectQuizLevel(level);
+      $("round").value=round+" "+level;
+      if(!$("round").value)return;
+      await loadQuiz();
+      showTab("quiz");
+      quizPage=Math.floor((no-1)/QUIZ_PAGE_SIZE);
+      showQuiz();
+      $("quizResult-"+(no-1))?.parentElement.scrollIntoView({block:"start"});
+    }
+    function roundInfo(item){
+      if(!item.rounds)return "";
+      const lines=Object.entries(item.rounds).reverse().map(([n,words])=>{
+        const matches=(papers?.[paperCode(n,studyLevel)]||[]).filter(q=>q.topics?.includes(item.title));
+        const buttons=matches.map(q=>`<button type="button" style="padding:4px 8px;margin:3px" onclick="openExam(${Number(n)},${q.question_no},'${studyLevel}')">${q.question_no}번 풀기</button>`).join("");
+        return esc(n)+"회 · "+esc(words.join(", "))+" "+buttons;
+      });
+      return `<details style="margin:10px 0"><summary>관련어 등장 (보기 포함) ${lines.length}회 / ${item.total}회분</summary>
+        <small>${lines.join("<br>")}</small></details>`;
+    }
     async function loadItems(era = "") {
       const container = document.getElementById("itemsContainer");
       const countText = document.getElementById("countText");
       try {
         const version=++studyVersion;
         document.querySelectorAll("#filters button").forEach(b=>b.classList.toggle("active",b.textContent===(era||"전체") || (era==="통일신라" && b.textContent.startsWith(era))));
-        const data=await (await request("/items?era="+encodeURIComponent(era))).json();
+        studyEra=era;
+        if(!papers){
+          try{papers=await (await request("/paper-data")).json()}catch{papers={}}
+          if(version!==studyVersion)return;
+        }
+        const level=studyLevel;
+        document.querySelectorAll("#levels button").forEach(button=>{
+          const active=button.textContent===level;
+          button.classList.toggle("active",active);
+          button.setAttribute("aria-pressed",String(active));
+        });
+        const [data,stats]=await Promise.all([
+          request("/items?era="+encodeURIComponent(era)).then(r=>r.json()),
+          level==="전체 자료" ? null : request("/study-trends").then(r=>r.json())
+        ]);
         if(version!==studyVersion)return;
         items=data;
-        countText.innerText = `총 ${items.length}개의 항목`;
+        if(stats){
+          const rounds=stats.rounds[level];
+          const duplicates=new Set(["고구려 광개토대왕","팔만대장경","세종과 훈민정음","대동법","갑오개혁"]);
+          items=data.filter(item=>!duplicates.has(item.title)).map(item=>{
+            const found=stats.hits[item.title]?.[level]||{};
+            return {...item,rounds:found,total:rounds.length,frequency:Object.keys(found).length};
+          }).filter(item=>item.frequency>0).sort((a,b)=>b.frequency-a.frequency);
+        }
+        countText.innerText = level+" · 학습 카드 "+items.length+"개";
 
         if (!items.length) {
-          container.innerHTML = "<p>해당 시대의 항목이 없습니다.</p>";
+          container.innerHTML = "<p>이 조건에서 확인된 카드가 없습니다. 전체 자료에서도 확인해 보세요.</p>";
           return;
         }
 
@@ -610,12 +699,14 @@ if (location.hostname.endsWith(".onrender.com")) {
           <article>
             <small>${esc(item.era)}　/　${esc(item.category)}</small>
             <h3>${esc(item.title)}</h3><p>${esc(item.summary)}</p>
+            ${roundInfo(item)}
             <button onclick="tutorFor(${item.id})">튜터에게 묻기 ↗</button>
             <details style="margin-top:15px" ontoggle="if(this.open)loadNotes(${item.id})"><summary>메모 · 관련 자료</summary>
             <input type="text" id="note-input-${item.id}" placeholder="메모 입력..." />
             <button type="button" onclick="saveNote(${item.id})">메모 저장</button>
             <ul id="note-list-${item.id}"></ul>
              <div>
+              ${/^https:\/\/encykorea\.aks\.ac\.kr\/Article\/E[0-9]+$/.test(item.source_url) ? `<a href="${esc(item.source_url)}" target="_blank" rel="noopener">한국민족문화대백과사전 ↗</a>` : ""}
               <a href="https://www.google.com/search?q=site:contents.history.go.kr+${encodeURIComponent(item.title || "")}" target="_blank">우리역사넷에서 검색 ↗</a>
               <a href="https://www.historyexam.go.kr/" target="_blank">한국사능력검정시험 ↗</a>
               <a href="https://www.riss.kr/search/Search.do?query=${encodeURIComponent(item.title || "")}" target="_blank">RISS 논문 검색 ↗</a>
@@ -658,20 +749,88 @@ if (location.hostname.endsWith(".onrender.com")) {
 
     let quizList = [];
     let quizVersion=0;
+    let papers=null;
+    const eraNames=["선사·고조선","삼국","통일신라·발해","고려","조선","근대","현대","검토 필요"];
+    const paperCode=(round,level)=>round+(level==="기본"?"b":"a");
+    function levelRounds(level){
+      return Object.keys(papers||{}).filter(code=>code.endsWith(level==="기본"?"b":"a"))
+        .map(code=>Number(code.slice(0,-1))).sort((a,b)=>b-a);
+    }
+    function drawSeries(){
+      const level=$("round").value.split(" ")[1];
+      const rounds=levelRounds(level).reverse();
+      $("series").hidden=rounds.length!==8;
+      if(rounds.length!==8)return;
+      const select=$("trendEra");
+      if(!select.options.length)select.replaceChildren(...eraNames.map(e=>new Option(e,e)));
+      const counts=rounds.map(n=>papers[paperCode(n,level)].filter(q=>q.era===select.value).length);
+      const total=counts.reduce((a,b)=>a+b,0);
+      $("seriesBase").textContent=level+" · "+select.value+" · 잠정 집계 "+total+"/400문항 ("+(total/4).toFixed(1)+"%)";
+      $("seriesBars").innerHTML=rounds.map((n,i)=>`<div style="display:grid;grid-template-columns:3em 1fr 6em;gap:6px;align-items:center;margin:9px 0">
+        <span>${n}회</span><div style="background:#edf3ef;border-radius:6px"><div style="height:12px;border-radius:6px;background:#176b58;width:${counts[i]*2}%"></div></div>
+        <small>${counts[i]}문항 · ${counts[i]*2}%</small></div>`).join("");
+    }
+    let selecting=0;
+    async function selectQuizLevel(level){
+      const token=++selecting;
+      if(!papers){
+        try{papers=await (await request("/paper-data")).json()}catch{papers={}}
+        if(token!==selecting)return;
+      }
+      if(level!=="기본") level="심화";
+      const available=levelRounds(level);
+      const rounds=available.length===8?available:(level==="기본"?[79,78]:[81,79]);
+      const select=$("round");
+      const previous=select.value;
+      select.replaceChildren(...rounds.map(n=>new Option(n+"회",n+" "+level)));
+      if(previous.endsWith(level))select.value=previous;
+      document.querySelectorAll("#quizLevels button").forEach(b=>{
+        const active=b.textContent===level;
+        b.classList.toggle("active",active);
+        b.setAttribute("aria-pressed",String(active));
+      });
+      return loadQuiz();
+    }
     async function loadQuiz(){
       const version=++quizVersion;
       const [round,level]=$("round").value.split(" ");
       quizLoaded=false;
+      $("paperScore").textContent="";
+      drawSeries();
+      for(const id of ["chart","topEras","chartBase","quizProgress","quizQuestion"]) $(id).replaceChildren();
+      $("chartTitle").textContent=round==="81"?"시대별 출제 비율":"시대별 연습문제 비율";
       $("quizChoices").textContent="문제를 불러오는 중…";
       $("prev").disabled=$("next").disabled=true;
       try{
-        const data=await (await request("/quiz?exam_round="+round+"&exam_level="+encodeURIComponent(level))).json();
+        const code=paperCode(round,level);
+        const data=papers?.[code]?.map(r=>({...r,code})) || await (await request("/quiz?exam_round="+round+"&exam_level="+encodeURIComponent(level))).json();
         if(version!==quizVersion)return;
-        quizList=data;quizPage=0;quizLoaded=true;showQuiz();
-      }catch{ $("quizChoices").textContent="문제 조회 실패 · 탭을 다시 눌러 주세요." }
+        updateChart(data,round,level);
+        quizList=data;quizPage=0;quizLoaded=true;showQuiz();scorePaper();
+      }catch{ if(version!==quizVersion)return; $("quizChoices").textContent="문제 조회 실패 · 탭을 다시 눌러 주세요." }
     }
 
+function answerKey(item){return $("round").value+"-"+item.question_no;}
 const QUIZ_PAGE_SIZE = 5;
+    function scorePaper(){
+      if(!quizList[0]?.code)return;
+      const done=quizList.filter(q=>answers[answerKey(q)]);
+      const score=done.reduce((v,q)=>v+(answers[answerKey(q)]===q.answer?q.score:0),0);
+      $("paperScore").textContent=done.length+" / 50문항 풀이 · 현재 "+score+" / 100점";
+    }
+    function paperQuestion(item,index){
+      const page="/paper-page/"+item.code+"-"+String(item.page).padStart(2,"0")+".jpg";
+      const count=item.code.endsWith("b")?4:5;
+      const width=item.width/2;
+      return `<div style="padding:12px 0;border-bottom:1px solid #dce4dc">
+        <div class="row"><strong>${item.question_no}번 · ${item.score}점</strong>
+        <a href="${page}" target="_blank" rel="noopener">원본 ${item.page}쪽 확대 ↗</a></div>
+        <div style="position:relative;overflow:hidden;max-width:560px;aspect-ratio:${width}/${item.bottom-item.top};margin:10px auto">
+          <img loading="lazy" alt="${item.question_no}번 문제와 보기" src="${page}" style="position:absolute;max-width:none;width:200%;height:auto;left:-${item.col*100}%;top:-${item.top*100/(item.bottom-item.top)}%">
+        </div>
+        <div class="row">${Array.from({length:count},(_,j)=>`<button style="flex:1;width:auto;text-align:center" onclick="checkQuiz(${j+1},${index})">${j+1}번</button>`).join("")}</div>
+        <div aria-live="polite" id="quizResult-${index}"></div></div>`;
+    }
     let quizPage = 0;
 
     function showQuiz() {
@@ -698,6 +857,7 @@ const QUIZ_PAGE_SIZE = 5;
 
       cEl.innerHTML = pageItems.map((item, idx) => {
              const realIdx = start + idx;
+             if(item.code)return paperQuestion(item,realIdx);
 
         const choices = [
             item.choice_1,
@@ -744,8 +904,8 @@ const QUIZ_PAGE_SIZE = 5;
       }).join("");
 
       pageItems.forEach((q, i) => {
-          if(answers[q.id]){
-              checkQuiz(answers[q.id], start + i);
+          if(answers[answerKey(q)]){
+              checkQuiz(answers[answerKey(q)], start + i);
           }
       });
     }
@@ -763,7 +923,8 @@ const QUIZ_PAGE_SIZE = 5;
           item.choice_4,
           item.choice_5
       ].filter(Boolean); 
-      answers[item.id]=selected;
+      answers[answerKey(item)]=selected;
+      scorePaper();
       rEl.parentElement.querySelectorAll("button").forEach((b,i)=>b.classList.toggle("active",i+1===selected));
       rEl.style.color=selected===item.answer?"#176142":"#a23724";
       rEl.textContent=(selected===item.answer?"정답입니다. ":"정답은 "+item.answer+"번입니다. ")+(item.explanation||"");
@@ -804,7 +965,7 @@ async function loadModelChart(){
             const label = document.createElement("p");
             label.textContent = model + "  " + accuracy + "%";
             label.style.fontWeight = "bold";
-            label.style.marginBottom = "6px";
+            label.style.marginBottom = "0";
 
             const background = document.createElement("div");
             background.style.background = "#e8eeeb";
@@ -812,7 +973,7 @@ async function loadModelChart(){
 
             const bar = document.createElement("div");
             bar.style.width = accuracy + "%";
-            bar.style.height = "24px";
+            bar.style.height = "12px";
             bar.style.borderRadius = "8px";
 
             bar.style.background = model.includes("RAG")
@@ -831,17 +992,27 @@ async function loadModelChart(){
 
 loadModelChart();
 // 실제 기출문제 시대별 출제 비율
-async function updateChart(){
-
-    const chart = document.getElementById("chart");
-
+// 로컬 연습문제의 문항 번호 순서에 따른 시대 분류. 81회는 DB의 era 사용.
+const practiceEraCodes={
+  "78 기본":"12457",
+  "79 기본":"11222344455556666777",
+  "79 심화":"1124455667"
+};
+function updateChart(rows,round,level){
+    const chart=$("chart");
     try {
-        const response = await request(
-            `${API_BASE}/quiz-statistics`
-        );
-
-        const data = await response.json();
-
+        const eras=["선사·고조선","삼국","통일신라·발해","고려","조선","근대","현대"];
+        const data=Object.fromEntries(eras.map(era=>[era,0]));
+        const codes=practiceEraCodes[round+" "+level];
+        for(const item of rows){
+          const era=item.era || eras[Number(codes?.[item.question_no-1])-1];
+          if(eras.includes(era))data[era]++;
+          else data["미분류"]=(data["미분류"]||0)+1;
+        }
+        const provisional=rows[0]?.code && rows[0].code!=="81a";
+        const complete=round==="81" && level==="심화" && rows.length===50;
+        $("chartTitle").textContent=provisional?"시대별 분류 · 잠정":complete?"시대별 출제 비율":"시대별 연습문제 비율";
+        $("chartBase").textContent=round+"회 "+level+" · "+(complete?"전체 ":"등록 문항 기준 · ")+rows.length+"문항";
         chart.replaceChildren();
 
         // 전체 문항 수 계산
@@ -856,6 +1027,13 @@ async function updateChart(){
             return;
         }
 
+        if(provisional)$("chartBase").textContent=round+"회 "+level+" · 50문항 중 "+(data["검토 필요"]||0)+"문항 검토 필요 · 글자 인식 기반 자동 분류";
+        const top = Object.entries(data).filter(([e,n])=>e!=="검토 필요"&&n>0).sort((a,b) => b[1] - a[1]).slice(0,3);
+        const sum = top.reduce((acc, pair) => acc + pair[1], 0);
+        document.getElementById("topEras").textContent =
+            top.map(([era,n]) => era + " " + +(100*n/total).toFixed(1) + "%").join(" · ") +
+            " — 합계 " + sum + "문항 (" + +(100*sum/total).toFixed(1) + "%)";
+
         // 시대별 그래프 생성
         for (const era in data){
 
@@ -868,7 +1046,7 @@ async function updateChart(){
                 `${era}  ${count}문항 (${percent.toFixed(1)}%)`;
 
             label.style.fontWeight = "bold";
-            label.style.marginBottom = "6px";
+            label.style.marginBottom = "0";
 
             const background = document.createElement("div");
             background.style.background = "#e8eeeb";
@@ -876,8 +1054,8 @@ async function updateChart(){
 
             const bar = document.createElement("div");
             bar.style.width = percent + "%";
-            bar.style.height = "24px";
-            bar.style.background = "#176b58";
+            bar.style.height = "12px";
+            bar.style.background = era==="검토 필요"?"#9a8763":"#176b58";
             bar.style.borderRadius = "8px";
 
             background.appendChild(bar);
@@ -930,7 +1108,7 @@ if (!question) return;
       });
     }
 
-    showTab("study");loadItems("");updateChart();
+    showTab("study");loadItems("");
     async function loadSchedules() {
       const tbody = document.getElementById("scheduleTableBody");
       if (!tbody) return;

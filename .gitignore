@@ -15,3 +15,5 @@ __pycache__/
 # 백업 및 테스트 파일
 backup-original/
 check.cjs
+# Local exam images
+quiz_data/paper_pages/

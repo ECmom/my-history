@@ -23,6 +23,29 @@ from src.api.llm_api import ask_llm as ask_history
 from contextlib import closing
 import re
 
+# 원본 시험지는 로컬에서 준비된 경우에만 제공한다.
+PAGES = BASE_DIR / "quiz_data" / "paper_pages"
+
+@app.get("/paper-data")
+def get_paper_data():
+    papers = json.loads((BASE_DIR / "quiz_data" / "papers.json").read_text(encoding="utf-8"))
+    return {code: rows for code, rows in papers.items()
+            if all((PAGES / f"{code}-{page:02}.jpg").is_file() for page in range(1, 13))}
+
+
+@app.get("/paper-page/{filename}")
+def get_paper_page(filename: str):
+    from fastapi import HTTPException
+    if not re.fullmatch(r"[0-9]{2}[ab]-(0[1-9]|1[0-2])\.jpg", filename) or not (PAGES / filename).is_file():
+        raise HTTPException(status_code=404)
+    return FileResponse(PAGES / filename)
+
+
+@app.get("/study-trends")
+def study_trends():
+    return FileResponse(BASE_DIR / "src" / "db" / "study_trends.json")
+
+
 @app.get("/items")
 def get_items(era: str = Query(default="")):
     conn = sqlite3.connect(str(DB_PATH))
